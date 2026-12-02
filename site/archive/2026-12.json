@@ -1,7 +1,421 @@
 {
  "month": "2026-12",
- "updated": "2026-12-01T06:27:34.189774+00:00",
+ "updated": "2026-12-02T06:26:49.508369+00:00",
  "items": [
+  {
+   "title": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
+   "link": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests and scheduled codebase hygiene. By Robert Krzaczyński",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-01T19:50:00+00:00",
+   "id": "849f9f3c0189cff49aea95b85dc429f6763fd6b7a481f4c2ae649c8aa37eece4",
+   "tags": [
+    "architecture",
+    "cloud",
+    "programming"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+   "source": "Ars Technica",
+   "category": "General Tech",
+   "published": "2026-12-01T19:17:08+00:00",
+   "id": "6ee8995c8d9519897faf829e3066bea6fccaee90b2bcdc467bf3a8823d27c1fa",
+   "tags": [
+    "research"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Google Cloud Next 2027 registration is officially open",
+   "link": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open/",
+   "summary": "Google Cloud Next is heading back to Mandalay Bay Convention Center on April 13–15, 2027, and registration is live . If you lock in your ticket before January 28, 2027, you can get it for $1,099 USD, and get the earliest access to available hotels. With agentic transformation on practically every organization’s plan right now, Next is where you get the tools and skills to make it happen. Whether y",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-01T18:30:00+00:00",
+   "id": "084397e0a0afd22bdfe9842ef3c4db620fa2241d095244418fe6c4ceede2107a",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+   "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+   "summary": "I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time. That distinction made me interested in Linux Pressure Stall Information (PSI). A node can be fully utilized with two tasks running on two CP",
+   "source": "Kubernetes Blog",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-01T18:00:00+00:00",
+   "id": "ea545fedffe52dbb1dd177ccea258446008586a252a0d47e7bcff5cb144e144e",
+   "tags": [
+    "ai",
+    "cloud-native",
+    "hardware",
+    "kubernetes",
+    "open-source"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "AWS builds for more ambitious agents",
+   "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+   "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
+   "source": "AWS Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-01T17:52:24+00:00",
+   "id": "546f4ce73aa8e3fe5454e692b9f8578ac61283097e5d54124caacf51880acca3",
+   "tags": [
+    "ai",
+    "cloud"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "summary": "",
+   "source": "Google DeepMind",
+   "category": "AI & ML",
+   "published": "2026-12-01T17:01:46+00:00",
+   "id": "a65a484546ff728e74a1be1e4e6abb4b2ea81305ad6e76dc4b027b50543202b2",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
+   "link": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
+   "summary": "You can now build an end-to-end retrieval-augmented generation and document analytics pipeline over complex PDFs and documents in BigQuery using standard SQL. By combining layout-aware document parsing and chunking, background vector maintenance in autonomous embedding tables, and natural-language retrieval, you can turn raw files from Google Cloud Storage into searchable, analytics-ready tables t",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-01T17:00:00+00:00",
+   "id": "4ddb594c7a24236d377bda597d8ca52a2ccff48d8f5100c431a76708ac76f7bd",
+   "tags": [
+    "ai",
+    "cloud",
+    "databases"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "From borderless data to borderless context: context engineering for cross-cloud agents",
+   "link": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/",
+   "summary": "In our previous post, Cross-cloud conversational analytics made simple with open standards , we showed how Google Cloud's borderless Lakehouse lets you query Snowflake, Databricks and AWS Glue data in place from BigQuery. Once the data is reachable, the next step is to make sure that AI agents answer questions the same way your business does. We see that in many organizations, each team or domain ",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-01T17:00:00+00:00",
+   "id": "be7572c3097276e7b51b6386bdf88676e4a1e1a6deb06fbc582f25baca57652b",
+   "tags": [
+    "ai",
+    "cloud"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)",
+   "link": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/",
+   "summary": "Since we first introduced AI.AGG() in Preview , data teams have used it to synthesize millions of rows of unstructured text and multimodal data directly in SQL, from distilling product feedback to investigating application logs. The AI.AGG() function in BigQuery recently reached general availability (GA). Alongside the GA release, we also rolled out one of the most requested capabilities from our ",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-01T17:00:00+00:00",
+   "id": "7519d97cf0b344f0e3f68549521740ed2890cc7785ab085e1b756538bc667439",
+   "tags": [
+    "ai",
+    "cloud",
+    "databases"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Customers cite 319% ROI with Gemini in Google Security Operations",
+   "link": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/",
+   "summary": "The most time-consuming part of a security investigation usually happens before anyone makes a decision. Analysts look up indicators, jump between the SIEM, EDR, and cloud consoles to piece together what happened, and then write a final report once the case closes. This work falls on teams that are already stretched thin. Two new reports look at what happens when Gemini in Google Security Operatio",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-01T17:00:00+00:00",
+   "id": "e06edd2093b19f6dc9cba391cecc800533d1ab545eedf283591889377f6a63ca",
+   "tags": [
+    "cloud",
+    "security"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Bridge app-to-network diagnostics with Network Services Monitoring",
+   "link": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/",
+   "summary": "When a Google Kubernetes Engine (GKE) service drops connections or hits timeouts, triage often bounces between application owners and network admins. And as workloads evolve from static microservices to sidecarless service meshes and AI agents, correlating application signals with the underlying network only gets more important. We’re announcing the preview of Network Services Monitoring , which w",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-01T17:00:00+00:00",
+   "id": "4d2b45a1433d51e1be8d5a6f9c921ae493069aa786e6584ae06f7a37b2d88b5e",
+   "tags": [
+    "ai",
+    "architecture",
+    "cloud",
+    "kubernetes",
+    "networking",
+    "observability"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "source": "Google DeepMind",
+   "category": "AI & ML",
+   "published": "2026-12-01T16:58:29+00:00",
+   "id": "8a3a6b050a30c2ccbf1c104c77d183c4f212b6809b09eed49d8569d40b087a90",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "AWS is making a higher standard of security possible",
+   "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+   "summary": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.",
+   "source": "AWS Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-01T16:32:44+00:00",
+   "id": "b2a9f69be3ab9fb04d46a1ee4f58e342a341ca4d0698a670a2fa040452b7b783",
+   "tags": [
+    "ai",
+    "cloud",
+    "security"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "link": "https://openai.com/index/openai-aws-reinvent-2026",
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-01T16:30:00+00:00",
+   "id": "0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862",
+   "tags": [
+    "ai",
+    "cloud",
+    "research"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "summary": "",
+   "source": "Hugging Face Blog",
+   "category": "AI & ML",
+   "published": "2026-12-01T15:56:55+00:00",
+   "id": "4429878c784dc5cc2cd1ea664f8280d6f6bcd1125fcd9140752ada7f509dcda7",
+   "tags": [
+    "ai",
+    "open-source",
+    "research"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "summary": "",
+   "source": "Hugging Face Blog",
+   "category": "AI & ML",
+   "published": "2026-12-01T15:50:26+00:00",
+   "id": "167cc122864d48b1c744ab35a65e8e3c7879add63ac6feb4ffbd9950ca3c9e62",
+   "tags": [
+    "ai",
+    "open-source"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+   "link": "https://spectrum.ieee.org/erector-set-inventor",
+   "summary": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures. Over the next few decades, the",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-01T15:00:01+00:00",
+   "id": "f76e0604f042d343115d76d1759b5acca0ef6dadd0b655a8abc08df04fdcee9b",
+   "tags": [
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Building the next cognitive network",
+   "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently ",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-01T15:00:00+00:00",
+   "id": "47039b6f15b882948630823ce328bbd2645045cb22b1d19be957937e11747f20",
+   "tags": [
+    "ai",
+    "databases",
+    "networking",
+    "research"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+   "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
+   "summary": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacking in” to describe the communications landscape to come. It was also the year that a precocious Brow",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-01T14:00:01+00:00",
+   "id": "8d8e31b5f74993da93015e4315ba4a4b9122967578848797fa10d3f560396707",
+   "tags": [
+    "hardware",
+    "networking",
+    "research"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "QCon San Francisco 2026: Kent Beck on Features With Futures",
+   "link": "https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Kent Beck argued at QCon San Francisco 2026 that AI coding tools consume future development options faster than earlier methods. He distinguished features from \"futures\" and recommended alternating delivery with refactoring. He also said tools should preserve human struggle, flow, and belonging. He offered exercises instead of solutions. By Daniel Curtis",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-01T13:20:00+00:00",
+   "id": "1700d0ff58258151c714347070ac8edd118668ed3f672a7d5de6f54583497545",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "The Download: AI’s impacts on cryptography and medicine",
+   "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-01T13:10:00+00:00",
+   "id": "a62c43d501dd31ed4797094b067adace91b55e10babf6e7fa4504fb738700e16",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Securing the enterprise with AI detection and response",
+   "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-01T13:00:00+00:00",
+   "id": "24020cfb18c1da36461636bf81e7e294f056f23def72ff31e9a471a2eb9d38b5",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
+   "link": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Some of the world's largest organisations have unknowingly been distributing malware to their website visitors after attackers compromised JavaScript delivered through Optimizely's Web Experimentation platform. By Craig Risi",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-01T12:00:00+00:00",
+   "id": "7c08818a900139a79818ff543228f1a6f9807f7ce631bf459b8ad1242968e9d6",
+   "tags": [
+    "architecture",
+    "programming",
+    "security"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Raising the stakes for enterprise networks with AI modernization",
+   "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-01T12:00:00+00:00",
+   "id": "10d091ae75cc53d7b230793bdda855f49b1313856bcf53c585b4971d5fe56330",
+   "tags": [
+    "ai",
+    "networking",
+    "research"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study",
+   "link": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Catherine Weeks discusses Red Hat's framework for scaling agentic AI across the SDLC. She shares how engineering teams balance copilots and autonomous AI factories across organizational, team, and individual layers - automating painful bottlenecks like oversized RFEs while using custom eval harnesses, sandboxing, and human-in/on-the-loop controls to ensure speed never compromises software quality.",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-01T11:00:00+00:00",
+   "id": "0172c73eaa8d7f77b9d27f32f4a17963199ab3aa0afdbf968efea5adfbd45618",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-01T10:25:16+00:00",
+   "id": "bed660c75f46d5cd3502835576ef858b2736d31309e9c9594e37a8584b5dea90",
+   "tags": [
+    "ai",
+    "research",
+    "security"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes",
+   "link": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Hugging Face has released a reproducible recipe and open LoRA adapters that train a frozen base model, with reinforcement learning, inside the coding agent it will actually run in. By Daniel Dominguez",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-01T10:08:00+00:00",
+   "id": "4a9cbcbe63a8d92c9e2bddff747ff4c20f659c425b6f4b7594a2f9654d306d2d",
+   "tags": [
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
+  {
+   "title": "Building secure AI agent infrastructure with OpenShell",
+   "link": "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/",
+   "summary": "A rich AI ecosystem needs more than powerful models and agents. It needs a shared foundation where developers can build the security, infrastructure, and operational tools that AI applications depend on. Kubernetes gave the cloud ecosystem...",
+   "source": "CNCF",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-01T10:00:00+00:00",
+   "id": "752a43d75b86af24f55ed63b80d0a12469713bf05bf06d8035d3f28e7d9cd2dc",
+   "tags": [
+    "ai",
+    "cloud-native",
+    "kubernetes",
+    "open-source",
+    "security"
+   ],
+   "first_seen": "2026-12-02T06:26:49.508369+00:00"
+  },
   {
    "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
    "link": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
