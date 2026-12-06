@@ -1,10 +1,70 @@
 {
- "updated": "2026-12-05T06:18:06.347277+00:00",
+ "updated": "2026-12-06T06:18:44.675910+00:00",
  "failed_sources": [
   "DevOps.com",
+  "Google DeepMind",
   "GitHub Engineering"
  ],
  "items": [
+  {
+   "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+   "link": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview. Multitenancy is coming for qualified customers; NVIDIA HGX B300 systems are announced with no date. B",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-06T05:30:00+00:00",
+   "id": "e33d09147a6d19bd19eacc0fba1a1c8b966f352682dccbdb187fb6d5f9e63be9",
+   "tags": [
+    "architecture",
+    "cloud",
+    "dev-tools",
+    "programming"
+   ],
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
+  },
+  {
+   "title": "The Ups and Downs of Robot Sounds",
+   "link": "https://spectrum.ieee.org/robot-sounds",
+   "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they als",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-05T14:00:01+00:00",
+   "id": "bb5474a2fc6e08f6991ae260d460c06de8cc4c724eeb5f62940ae2d6c8fbab3c",
+   "tags": [
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
+  },
+  {
+   "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+   "link": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Originally developed to speed up Android builds, ABFS is being extended to work with Bazel and Chromium. By Sergio De Simone",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-05T12:00:00+00:00",
+   "id": "fe9ed5d4b179eb0b3508bd337d1b4fa57ab66f4625ee20ec1487e5a8b3c1ba26",
+   "tags": [
+    "architecture",
+    "dev-tools",
+    "programming"
+   ],
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
+  },
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-05T09:00:00+00:00",
+   "id": "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
+  },
   {
    "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
    "link": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -17,7 +77,33 @@
     "architecture",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
+  },
+  {
+   "title": "What’s new with Google Cloud",
+   "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+   "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block <ListValue: []> Nov 30 - Dec 4 Dynamic",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-04T17:00:00+00:00",
+   "id": "d38b64296c7190bdeefcd18f395a8756cf5bd678a216525d01fadbc6cb71c0b4",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
+  },
+  {
+   "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+   "summary": "With Gemini , you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives Gemini a knowledge and context layer: a graph of your accounts, people and systems that helps multi-a",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-04T17:00:00+00:00",
+   "id": "0a1e204eba1eefb0704d42c3974c275edf220351a5e9108bc14be028c5862723",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "A guide to improve your brand safety",
@@ -31,7 +117,7 @@
     "ai",
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
@@ -46,7 +132,7 @@
     "cloud",
     "hardware"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
@@ -59,33 +145,7 @@
    "tags": [
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "What’s new with Google Cloud",
-   "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-   "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block <ListValue: []> Nov 30 - Dec 4 Dynamic",
-   "source": "Google Cloud Blog",
-   "category": "Cloud & Infrastructure",
-   "published": "2026-12-04T17:00:00+00:00",
-   "id": "d38b64296c7190bdeefcd18f395a8756cf5bd678a216525d01fadbc6cb71c0b4",
-   "tags": [
-    "cloud"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
-   "link": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
-   "summary": "With Gemini , you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives Gemini a knowledge and context layer: a graph of your accounts, people and systems that helps multi-a",
-   "source": "Google Cloud Blog",
-   "category": "Cloud & Infrastructure",
-   "published": "2026-12-04T17:00:00+00:00",
-   "id": "0a1e204eba1eefb0704d42c3974c275edf220351a5e9108bc14be028c5862723",
-   "tags": [
-    "cloud"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Expanding AI access for California’s public servants",
@@ -99,7 +159,7 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers",
@@ -114,7 +174,7 @@
     "programming",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Ash: a leading Physical AI model built for the edge",
@@ -128,7 +188,7 @@
     "ai",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags",
@@ -143,7 +203,7 @@
     "architecture",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
@@ -159,7 +219,7 @@
     "research",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
@@ -173,7 +233,7 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "CRI-O ended support for container-level restore",
@@ -188,7 +248,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development",
@@ -204,7 +264,7 @@
     "dev-tools",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
@@ -220,7 +280,7 @@
     "cloud",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -234,7 +294,7 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
@@ -247,7 +307,7 @@
    "tags": [
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Presentation: The Hidden Power of Boring Problems",
@@ -261,7 +321,7 @@
     "architecture",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
@@ -278,7 +338,7 @@
     "databases",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -292,7 +352,7 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -306,7 +366,7 @@
     "ai",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
@@ -320,7 +380,7 @@
     "cloud",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
@@ -331,7 +391,7 @@
    "published": "2026-12-03T19:28:02+00:00",
    "id": "870295f40c4ed73bcc53ed351972dd6d65065345284dd5404274622e268dff9c",
    "tags": [],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
@@ -345,7 +405,7 @@
     "hardware",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools",
@@ -359,7 +419,21 @@
     "architecture",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
+  },
+  {
+   "title": "What’s new with Google Data Cloud",
+   "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+   "summary": "November 30 - December 4 Fine-Grained Access Control (FGAC) for Apache Iceberg tables managed by the Lakehouse runtime catalog in general availability : Bring robust Row-Level and Column-Level Security—including Dynamic Data Masking—directly to the BigQuery engine. This helps you secure sensitive data in-place without file duplication, while automatically restricting direct raw-file storage bypass",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-03T17:00:00+00:00",
+   "id": "1fe79cef03fb98b72fb3860e4f6173dacf35e64863ea1816bd52b5719202ed38",
+   "tags": [
+    "cloud",
+    "security"
+   ],
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How state health agencies can tackle complex workflows with Gemini",
@@ -372,21 +446,7 @@
    "tags": [
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
-   "link": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
-   "summary": "Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards. In 2021, persistent power and infrastructure challenges at a rural data center prompted Myralis to become the first Brazi",
-   "source": "Google Cloud Blog",
-   "category": "Cloud & Infrastructure",
-   "published": "2026-12-03T17:00:00+00:00",
-   "id": "9fd9cb865ef198b0069db7b6ae0a8751ffa07c727fd49a5955aef76c65f3458e",
-   "tags": [
-    "ai",
-    "cloud"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
@@ -400,7 +460,7 @@
     "cloud",
     "kubernetes"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Flattening PostgreSQL vector index memory with AlloyDB ScaNN",
@@ -415,21 +475,21 @@
     "databases",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
-   "title": "What’s new with Google Data Cloud",
-   "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-   "summary": "November 30 - December 4 Fine-Grained Access Control (FGAC) for Apache Iceberg tables managed by the Lakehouse runtime catalog in general availability : Bring robust Row-Level and Column-Level Security—including Dynamic Data Masking—directly to the BigQuery engine. This helps you secure sensitive data in-place without file duplication, while automatically restricting direct raw-file storage bypass",
+   "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
+   "link": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
+   "summary": "Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards. In 2021, persistent power and infrastructure challenges at a rural data center prompted Myralis to become the first Brazi",
    "source": "Google Cloud Blog",
    "category": "Cloud & Infrastructure",
    "published": "2026-12-03T17:00:00+00:00",
-   "id": "1fe79cef03fb98b72fb3860e4f6173dacf35e64863ea1816bd52b5719202ed38",
+   "id": "9fd9cb865ef198b0069db7b6ae0a8751ffa07c727fd49a5955aef76c65f3458e",
    "tags": [
-    "cloud",
-    "security"
+    "ai",
+    "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -443,7 +503,7 @@
     "ai",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -457,7 +517,7 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Rethinking governance for AI at scale",
@@ -471,7 +531,7 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Building for two complementary modes of AI work",
@@ -485,7 +545,7 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "The Download: A renewables power couple and encryption alarm bells",
@@ -498,7 +558,7 @@
    "tags": [
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
@@ -513,7 +573,7 @@
     "architecture",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
@@ -528,7 +588,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
@@ -546,7 +606,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How we measure alignment",
@@ -561,7 +621,7 @@
     "observability",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own",
@@ -577,22 +637,7 @@
     "networking",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
-   "link": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "summary": "PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) - not a single pass rate. In Q4 2026, all six AI systems met or beat Playwright on reliability, but none achieved perfect perception, and intent was weakest for every tool. False Heals need separate reporting. By Amanul Chowdhury",
-   "source": "InfoQ",
-   "category": "Software Engineering",
-   "published": "2026-12-03T09:00:00+00:00",
-   "id": "d822b1495dba50915004961d12888a774322964c51f7e508e8559b22788beb87",
-   "tags": [
-    "ai",
-    "architecture",
-    "programming"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Pillsbury is rethinking access to its collective legal knowledge",
@@ -606,7 +651,7 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -620,7 +665,7 @@
     "ai",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "The demand for frontier intelligence",
@@ -634,7 +679,7 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
@@ -648,23 +693,7 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "AWS Context Goes Generally Available with Free Shared Graphs for Business Agents",
-   "link": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "summary": "AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization’s data, terms, and rules relate so agents can query that map instead of relying only on hand-written prompts and skills. According to AWS, creating and storing those graphs for eligible first-party database and analytics services carries no additional charge. By Robert Krzaczyński",
-   "source": "InfoQ",
-   "category": "Software Engineering",
-   "published": "2026-12-02T18:14:00+00:00",
-   "id": "acc997a385ecb6d0a484f650a510c67757a5e364da24e9c4abfd9d912860a51a",
-   "tags": [
-    "architecture",
-    "cloud",
-    "databases",
-    "programming"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How renewables can work together for cheaper power",
@@ -677,22 +706,22 @@
    "tags": [
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
-   "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
-   "link": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
-   "summary": "At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider's network can sometimes feel like a \"black box.\" When planning complex failover designs or evaluating ",
+   "title": "How Google Cloud uses AI to diagnose and repair data center hardware faster",
+   "link": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
+   "summary": "Google is expanding its machine learning (ML) compute fleet at a historic pace across Cloud TPUs and NVIDIA GPUs. Before each new cluster goes live, teams assemble thousands of machines and run every server tray through Quality Assurance (QA) stress tests.Every machine must pass QA before the cluster is handed to the customer. Quickly fixing the small fraction of complex multi-part faults accelera",
    "source": "Google Cloud Blog",
    "category": "Cloud & Infrastructure",
    "published": "2026-12-02T17:00:00+00:00",
-   "id": "1e1d337958c3c0dbb433419729b48ed5bf3d66bbbbac48235c0b2acee6a0ad71",
+   "id": "dfe70e55c7a57c485a21d57a2aaadb95c9fe7b9f4cf76d8cf596c4754ce6d6cf",
    "tags": [
     "ai",
     "cloud",
-    "networking"
+    "hardware"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
@@ -706,7 +735,7 @@
     "ai",
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "AWS helps agents do more with your data",
@@ -721,7 +750,7 @@
     "cloud",
     "databases"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -735,7 +764,7 @@
     "privacy",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -749,7 +778,7 @@
     "ai",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Varlock is joining Cloudflare",
@@ -766,7 +795,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
@@ -780,7 +809,7 @@
     "hardware",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead",
@@ -795,7 +824,7 @@
     "observability",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
@@ -809,12 +838,12 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Joint statement on transition to post-quantum cryptography",
    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
    "source": "OpenAI News",
    "category": "AI & ML",
    "published": "2026-12-02T08:00:00+00:00",
@@ -823,7 +852,7 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
@@ -837,7 +866,7 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
@@ -852,7 +881,7 @@
     "research",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Momentic builds software tests that adapt as products change",
@@ -866,21 +895,7 @@
     "ai",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Bringing dots to more people in ChatGPT",
-   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-   "source": "OpenAI News",
-   "category": "AI & ML",
-   "published": "2026-12-02T00:00:00+00:00",
-   "id": "02aec8b53abe4b2322f6e84cf3beb16ab4a8484d81fea958fd4b652c70698d3b",
-   "tags": [
-    "ai",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -894,7 +909,7 @@
     "ai",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -907,7 +922,7 @@
    "tags": [
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
@@ -921,7 +936,7 @@
     "hardware",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
@@ -938,7 +953,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "AWS builds for more ambitious agents",
@@ -952,35 +967,7 @@
     "ai",
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "summary": "",
-   "source": "Google DeepMind",
-   "category": "AI & ML",
-   "published": "2026-12-01T17:01:46+00:00",
-   "id": "a65a484546ff728e74a1be1e4e6abb4b2ea81305ad6e76dc4b027b50543202b2",
-   "tags": [
-    "ai",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-   "source": "Google DeepMind",
-   "category": "AI & ML",
-   "published": "2026-12-01T16:58:29+00:00",
-   "id": "8a3a6b050a30c2ccbf1c104c77d183c4f212b6809b09eed49d8569d40b087a90",
-   "tags": [
-    "ai",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "AWS is making a higher standard of security possible",
@@ -995,7 +982,7 @@
     "cloud",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
@@ -1009,7 +996,7 @@
     "ai",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
@@ -1023,7 +1010,7 @@
     "hardware",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Building the next cognitive network",
@@ -1039,7 +1026,7 @@
     "networking",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
@@ -1054,7 +1041,7 @@
     "networking",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Building secure AI agent infrastructure with OpenShell",
@@ -1071,7 +1058,7 @@
     "open-source",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "AWS builds new paths from idea to app for developers",
@@ -1084,7 +1071,7 @@
    "tags": [
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Post-quantum cryptography is still safe",
@@ -1101,7 +1088,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
@@ -1112,7 +1099,7 @@
    "published": "2026-11-30T23:29:26+00:00",
    "id": "6a37420c6c026c67838bafc7e89dea3bbcec0699962851180ff554430dea4ac5",
    "tags": [],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -1126,7 +1113,7 @@
     "ai",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
@@ -1143,7 +1130,7 @@
     "networking",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Amazon takes another shot at productivity software, this time with AI agents",
@@ -1156,7 +1143,7 @@
    "tags": [
     "ai"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
@@ -1171,7 +1158,7 @@
     "databases",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -1185,7 +1172,7 @@
     "ai",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "AutoFA: Towards Targeted AI Improvement",
@@ -1199,7 +1186,7 @@
     "ai",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Edge AI in wonderland",
@@ -1213,7 +1200,7 @@
     "ai",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
@@ -1227,7 +1214,7 @@
     "hardware",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
@@ -1241,7 +1228,7 @@
     "hardware",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Evaluating agents entirely on the Hub",
@@ -1255,7 +1242,7 @@
     "ai",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
@@ -1270,7 +1257,7 @@
     "hardware",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Control the harness, own your sovereignty",
@@ -1285,7 +1272,7 @@
     "cloud-native",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
@@ -1299,7 +1286,7 @@
     "hardware",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Backblaze explains why it's sharing customer information with advertisers",
@@ -1310,7 +1297,7 @@
    "published": "2026-11-25T18:38:29+00:00",
    "id": "78a2de901a3f77aa53ab3ba131764738a6fec4feee4aa4631fa2977ecc38327d",
    "tags": [],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Introducing Search for Agents",
@@ -1327,7 +1314,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote",
@@ -1343,7 +1330,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Mitsubishi Electric Research Lab CEO on How He Reached the C-Suite",
@@ -1357,7 +1344,7 @@
     "hardware",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
@@ -1372,21 +1359,7 @@
     "cloud",
     "hardware"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-   "source": "Google DeepMind",
-   "category": "AI & ML",
-   "published": "2026-11-24T13:07:53+00:00",
-   "id": "616293296550946fa78f0e19ab2c464c501f2e1f6e0b1ba1716bfe4b1f96cb5a",
-   "tags": [
-    "ai",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
@@ -1399,7 +1372,7 @@
    "tags": [
     "ai"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Terraform introduces tfpolicy support for Stacks, SCIM support, and more",
@@ -1414,21 +1387,7 @@
     "cloud",
     "dev-tools"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "source": "Google DeepMind",
-   "category": "AI & ML",
-   "published": "2026-11-23T16:59:40+00:00",
-   "id": "895b540db6a8889e694ca9f9b509808f44f14c578e93735626eea109f5cda62f",
-   "tags": [
-    "ai",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Kubernetes v1.38 Sneak Peek",
@@ -1443,7 +1402,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Probing DNS at Cloudflare",
@@ -1459,7 +1418,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
@@ -1473,7 +1432,7 @@
     "research",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
@@ -1487,7 +1446,7 @@
     "privacy",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
@@ -1501,7 +1460,7 @@
     "ai",
     "privacy"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
@@ -1517,7 +1476,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
@@ -1533,7 +1492,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Nomad in 2026: A Year of Scale, Security, and Ecosystem Velocity",
@@ -1548,7 +1507,7 @@
     "dev-tools",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "I Don’t Trust Visual Recordings Anymore. But One Day I Will Again",
@@ -1562,7 +1521,7 @@
     "hardware",
     "research"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "When a sync window closes: How Argo CD self-heal skipped the migration hook",
@@ -1576,7 +1535,7 @@
     "cloud-native",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
@@ -1592,7 +1551,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Man hired by Russia spied on Silicon Valley tech and defense company, feds say",
@@ -1603,22 +1562,7 @@
    "published": "2026-11-19T20:29:46+00:00",
    "id": "e30fbe0f278453b5ef9d417f30c48db176d35ca8ba2004bb2df988304af23c2a",
    "tags": [],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Community-Focused Academic Brings AI Tools to Colorado Farmers",
-   "link": "https://spectrum.ieee.org/ai-tools-for-rural-communities",
-   "summary": "Many farmers and ranchers in eastern Colorado are curious about artificial intelligence, but they don’t have a local tech-savvy person to show them how to use it. Xue “Alice” Dong has made that her job. Dong, an IEEE senior member, is an extension regional specialist with the Colorado State University Extension , CSU’s outreach arm. She works in Logan County and serves a 10-county farming area in ",
-   "source": "IEEE Spectrum",
-   "category": "Hardware & Emerging Tech",
-   "published": "2026-11-19T19:00:02+00:00",
-   "id": "3685f7cce830fbdd26c9710cb8ecaeeeb944414e1982f38150935603da73a306",
-   "tags": [
-    "ai",
-    "hardware",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
@@ -1634,7 +1578,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How to support your app on Kubernetes environments you don’t control",
@@ -1649,7 +1593,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How to tell a cyberattack from a plain old outage",
@@ -1660,7 +1604,7 @@
    "published": "2026-11-19T11:13:01+00:00",
    "id": "6cadbb246540361915647a6299d7388b060a862de5c9d8a0eaba8e6bb4422bf6",
    "tags": [],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
@@ -1677,35 +1621,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Introducing Gemini 4 Neon",
-   "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "summary": "",
-   "source": "Google DeepMind",
-   "category": "AI & ML",
-   "published": "2026-11-18T21:35:43+00:00",
-   "id": "fd9bebbff7e692862dad0cea3083003ab322baa30f38c6a3bb8661b8a80eee16",
-   "tags": [
-    "ai",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-   "summary": "",
-   "source": "Google DeepMind",
-   "category": "AI & ML",
-   "published": "2026-11-18T21:35:43+00:00",
-   "id": "a946de570e778246012ff6afc06ebb3392717c1a6382a1ab696bde2dac34e475",
-   "tags": [
-    "ai",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
@@ -1721,21 +1637,7 @@
     "cloud",
     "hardware"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Genie 4 is now available",
-   "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-   "summary": "",
-   "source": "Google DeepMind",
-   "category": "AI & ML",
-   "published": "2026-11-18T18:13:42+00:00",
-   "id": "ca9ca0837de1673fe7157c5aacee390a01e91aa92b23247bd7648dbf04542dc2",
-   "tags": [
-    "ai",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
@@ -1752,7 +1654,7 @@
     "dev-tools",
     "kubernetes"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
@@ -1769,7 +1671,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Optimizing Kubernetes admission control: Where Kyverno’s CEL admission cost actually goes",
@@ -1784,7 +1686,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
@@ -1798,7 +1700,7 @@
     "privacy",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Hundreds of websites deliver potent malware cocktail to unsuspecting visitors",
@@ -1811,7 +1713,7 @@
    "tags": [
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Quad9’s withdrawal from France: A canary in the coal mine",
@@ -1827,7 +1729,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
@@ -1841,7 +1743,7 @@
     "ai",
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
@@ -1856,7 +1758,7 @@
     "cloud",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
@@ -1870,7 +1772,7 @@
     "ai",
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
@@ -1887,7 +1789,7 @@
     "databases",
     "dev-tools"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Continuous improvement comes to Microsoft Foundry",
@@ -1900,7 +1802,7 @@
    "tags": [
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent",
@@ -1913,7 +1815,7 @@
    "tags": [
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Four Continents, Four New AWS Heroes: Closing Out 2026",
@@ -1926,7 +1828,7 @@
    "tags": [
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Engineering AI Discover",
@@ -1942,7 +1844,7 @@
     "databases",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
@@ -1955,7 +1857,7 @@
    "tags": [
     "ai"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "From exposed secrets to managed credentials: Reducing credential risk across the application lifecycle",
@@ -1969,7 +1871,7 @@
     "cloud",
     "dev-tools"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day",
@@ -1982,7 +1884,7 @@
    "tags": [
     "ai"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Scheduling the removal of the kube-proxy IPVS backend",
@@ -1997,7 +1899,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)",
@@ -2010,7 +1912,7 @@
    "tags": [
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "HCP introduces IBMid support and new enterprise governance capabilities",
@@ -2024,7 +1926,7 @@
     "cloud",
     "dev-tools"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Policy and Disclosure: 2026 Edition",
@@ -2039,21 +1941,7 @@
     "research",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Introducing Gemini 4 Hydrogen",
-   "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-   "summary": "",
-   "source": "Google DeepMind",
-   "category": "AI & ML",
-   "published": "2026-11-12T18:00:50+00:00",
-   "id": "5b69826eead48a963c75ef963ac20caffa1fff8564f7b5d1ca73cdf7b0254da4",
-   "tags": [
-    "ai",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Test your applications against AWS locally with AWS Emulator",
@@ -2068,7 +1956,7 @@
     "open-source",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Who Runs the Ransomware Group Qilin?",
@@ -2082,21 +1970,7 @@
     "privacy",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-   "source": "Google DeepMind",
-   "category": "AI & ML",
-   "published": "2026-11-11T15:00:15+00:00",
-   "id": "ba0fcf4e325b4115c73c9ef83ebd1ffebf008c30d8d75edc5ffce3b5226c5537",
-   "tags": [
-    "ai",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
@@ -2110,7 +1984,7 @@
     "privacy",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "From insight to action: improving infrastructure risk posture with Terraform and Concert",
@@ -2125,49 +1999,7 @@
     "dev-tools",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Gemini 4 Carbon is now available",
-   "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-   "summary": "",
-   "source": "Google DeepMind",
-   "category": "AI & ML",
-   "published": "2026-11-10T16:03:47+00:00",
-   "id": "55cb0588b3e8436e78b20ba92abf5954e8afdc53ea4465ca363bb0d676246b75",
-   "tags": [
-    "ai",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-   "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-   "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-   "source": "Google DeepMind",
-   "category": "AI & ML",
-   "published": "2026-11-10T12:02:28+00:00",
-   "id": "0e9fb0eb84f13acffdc59012e1c88f7c2f202f69132c55eacdf5e3a2b2ad057d",
-   "tags": [
-    "ai",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
-  },
-  {
-   "title": "Opening the datasets behind our AI weather models",
-   "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-   "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-   "source": "Google DeepMind",
-   "category": "AI & ML",
-   "published": "2026-11-10T11:13:04+00:00",
-   "id": "1972a6107d7cc016e042577c535c6d7718b92a32634391969262b9d5dec605c7",
-   "tags": [
-    "ai",
-    "research"
-   ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026)",
@@ -2180,7 +2012,7 @@
    "tags": [
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
@@ -2195,7 +2027,7 @@
     "databases",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications",
@@ -2211,7 +2043,7 @@
     "dev-tools",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Stop treating agents as one-off projects and start running them as a continuous discipline",
@@ -2225,7 +2057,7 @@
     "ai",
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Migrate Sentinel and OPA policies to Terraform policy faster with the Terraform policy agent",
@@ -2240,7 +2072,7 @@
     "cloud-native",
     "dev-tools"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Secure AI credentials from discovery to remediation with Vault Radar and Vault",
@@ -2255,7 +2087,7 @@
     "cloud",
     "dev-tools"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200",
@@ -2268,7 +2100,7 @@
    "tags": [
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Want to Rent an Internet Address at the White House?",
@@ -2282,7 +2114,7 @@
     "privacy",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Amazon S3 Tables now offer managed migration of Apache Hive tables to Apache Iceberg",
@@ -2295,7 +2127,7 @@
    "tags": [
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Introducing IBM Cloud Secrets Manager Vault Dedicated: HashiCorp Vault Enterprise, managed by IBM",
@@ -2309,7 +2141,7 @@
     "cloud",
     "dev-tools"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
@@ -2323,7 +2155,7 @@
     "privacy",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
@@ -2336,7 +2168,7 @@
    "tags": [
     "cloud"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "From Working Group to SIG Architecture: spotlight on AI Conformance",
@@ -2353,7 +2185,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Building Self-Service into Terraform: Introducing Terraform Developer Portal (Public Preview)",
@@ -2367,7 +2199,7 @@
     "cloud",
     "dev-tools"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
@@ -2383,7 +2215,7 @@
     "research",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Announcing the Workload Conformance Working Group",
@@ -2398,7 +2230,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Terraform advances infrastructure lifecycle management for the agentic era",
@@ -2413,7 +2245,7 @@
     "cloud",
     "dev-tools"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Making Failure Diagnosis Reliable with Pensive AI",
@@ -2429,7 +2261,7 @@
     "databases",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Multi‑Ratio Video Resizing for Mobile Feed and Marketing",
@@ -2444,7 +2276,7 @@
     "databases",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Beyond API Compatibility: Building a Tool to Measure the Blast Radius of Library Changes",
@@ -2459,7 +2291,7 @@
     "databases",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Single-tenant Titus: VM-level isolation on a multi-tenant container platform",
@@ -2475,7 +2307,7 @@
     "databases",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
@@ -2489,7 +2321,7 @@
     "privacy",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
@@ -2503,7 +2335,7 @@
     "privacy",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale",
@@ -2519,7 +2351,7 @@
     "observability",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Integrating Netflix’s Foundation Model into Personalization applications",
@@ -2534,7 +2366,7 @@
     "databases",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "DataJunction as Netflix’s answer to the missing piece of the modern data stack",
@@ -2549,7 +2381,7 @@
     "databases",
     "programming"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Why Is My Kubernetes Job Still Pending? Tracing Kueue Admission with Headlamp",
@@ -2565,7 +2397,7 @@
     "observability",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
@@ -2579,7 +2411,7 @@
     "privacy",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "The Shift to cgroup v2 in Kubernetes: What You Need to Know",
@@ -2595,7 +2427,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "How to fix a bug in a fix",
@@ -2609,7 +2441,7 @@
     "research",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Scaling Kubernetes Workloads with Node Swap",
@@ -2626,7 +2458,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Spotlight on SIG Apps",
@@ -2643,7 +2475,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Kubernetes v1.37: Tracking When a PersistentVolumeClaim Was Last Used (Beta)",
@@ -2659,7 +2491,7 @@
     "open-source",
     "privacy"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Windows Exploitation Techniques: Dangling COM Object Registrations",
@@ -2673,7 +2505,7 @@
     "research",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Kubernetes v1.37: Hardening Container Storage with Bind Mount Options and EmptyDir Permissions",
@@ -2689,7 +2521,7 @@
     "open-source",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Kubernetes v1.37: Pod-Level Resource Managers graduated to Beta",
@@ -2705,7 +2537,7 @@
     "kubernetes",
     "open-source"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Testing race conditions with memory access tracing and stack-based delay injection",
@@ -2720,7 +2552,7 @@
     "research",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Intent to Ship: JPEG XL",
@@ -2735,7 +2567,7 @@
     "programming",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "PACT: Anonymous Credentials for the Web",
@@ -2751,7 +2583,7 @@
     "programming",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Announcing Web Serial Support in Firefox",
@@ -2766,7 +2598,7 @@
     "programming",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens",
@@ -2780,7 +2612,7 @@
     "research",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Behind the Scenes Hardening Firefox with Claude Mythos Preview",
@@ -2797,7 +2629,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Trustworthy JavaScript for the Open Web",
@@ -2812,7 +2644,7 @@
     "programming",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Firefox Developer Edition and Beta: Try out Mozilla’s .rpm package!",
@@ -2827,7 +2659,7 @@
     "programming",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "On the Effectiveness of Mutational Grammar Fuzzing",
@@ -2841,7 +2673,7 @@
     "research",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Why is WebAssembly a second-class language on the web?",
@@ -2856,7 +2688,7 @@
     "programming",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "A Deep Dive into the GetProcessHandleFromHwnd API",
@@ -2870,7 +2702,7 @@
     "research",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Goodbye innerHTML, Hello setHTML: Stronger XSS Protection in Firefox 148",
@@ -2886,7 +2718,7 @@
     "security",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Launching Interop 2026",
@@ -2901,7 +2733,7 @@
     "programming",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Bypassing Administrator Protection by Abusing UI Access",
@@ -2915,7 +2747,7 @@
     "research",
     "security"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "CRLite: Fast, private, and comprehensive certificate revocation checking in Firefox",
@@ -2931,7 +2763,7 @@
     "programming",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Improving Firefox Stability in the Enterprise by Reducing DLL Injection",
@@ -2946,7 +2778,7 @@
     "programming",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   },
   {
    "title": "Launching Interop 2025",
@@ -2961,7 +2793,7 @@
     "programming",
     "web"
    ],
-   "first_seen": "2026-12-05T06:18:06.347277+00:00"
+   "first_seen": "2026-12-06T06:18:44.675910+00:00"
   }
  ]
 }
