@@ -1,7 +1,240 @@
 {
  "month": "2026-12",
- "updated": "2026-12-07T06:28:20.478243+00:00",
+ "updated": "2026-12-08T06:19:29.587725+00:00",
  "items": [
+  {
+   "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+   "summary": "Since launching Gemini 4 Hydrogen and Gemini 4 Neon on Google Cloud, forward-looking enterprises are moving fast to bring agents to production, with launch volume more than doubling what we saw for Gemini 3 Pro. 1 Today, we’ll share how you can make the most out of Hydrogen and Neon by showing real-world examples of how customers are already putting these models to work. Four ways customers are us",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-07T23:00:00+00:00",
+   "id": "7b2e0dbd0deba9af059a1e4dd5a707122afae8568e09a7fdb2cf73ca34cab8e4",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-07T18:28:21+00:00",
+   "id": "ffdd8e8a2656d06b2da527366dd1cba97b055962c2953c48531d9b37f9b8087a",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+   "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+   "summary": "",
+   "source": "Netflix TechBlog",
+   "category": "Software Engineering",
+   "published": "2026-12-07T17:01:02+00:00",
+   "id": "ca4a22d4218e2d835b365f7c1bd6d87cb9f3abe583bc3925903f6bef59f01f3d",
+   "tags": [
+    "architecture",
+    "databases",
+    "programming"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "Automating CI/CD and AgentOps for BigQuery data agents",
+   "link": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
+   "summary": "With Conversational Analytics in BigQuery generally available (GA), domain experts and analysts can build and publish no-code data agents in minutes. Putting those agents into production across an enterprise, however, requires more than manual console updates. In this post, we share a practical AgentOps blueprint for wrapping no-code BigQuery data agents in automated continuous integration and con",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-07T17:00:00+00:00",
+   "id": "657d89ee40cee38acc6ab44c85b8887f5b3dd466469ee92cdc9f3df70138b731",
+   "tags": [
+    "cloud",
+    "dev-tools"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
+   "link": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers raised security concerns about unscoped opt-in and XSS. Firefox and Safari have not shipped support, so postMessage-based scripts remain necessary. By Daniel Curtis",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-07T16:23:00+00:00",
+   "id": "c7dda4265b0718fb02f59270530c6368a3b19304f42d267f8710aec9033c956b",
+   "tags": [
+    "architecture",
+    "programming",
+    "security",
+    "web"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag",
+   "link": "https://www.infoq.com/news/2026/12/jep-546-jdk-28/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "JEP 546 adds opt-in adaptive heap sizing to ZGC in JDK 28. With -XX:+ZAdaptiveHeapSizing, the collector sizes the heap itself within nearly all of physical memory, tunable via -XX:ZGCIntensity. It supplies the 2 MB initial heap behind JEP 545's startup gains. By A N M Bazlur Rahman",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-07T15:35:00+00:00",
+   "id": "529894b5b0feb66b40ced72b416610ae054996c469235c049e246b173f0f882d",
+   "tags": [
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+   "link": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liberty 26.0.0.12. By Michael Redlich",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-07T15:30:00+00:00",
+   "id": "afa91b8469809c79cdcf65398e45eeaede6ad747aa381fd9071909f5ac637be7",
+   "tags": [
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+   "link": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context. The architecture separates advertising from response generation, letting ChatGPT deliver answers independently when ad serving is unavailable or slow. The platform reached a $1 billion annualized revenue run rate in under 200 days. By Le",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-07T14:31:00+00:00",
+   "id": "8746c38a0033f41f22a196766259f87759fbb290a87d86ddf60ff7dbe5c5f67c",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+   "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-07T13:10:00+00:00",
+   "id": "458efa3de2788702ad08005d4af762571b3e1d9023a8e29cf781ee91b9ec4337",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "Choosing a vendor-neutral AI coding harness",
+   "link": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/",
+   "summary": "AI coding agents are quickly becoming part of the maintainer toolchain. For many developers, the question is no longer whether to use an agent, but which coding harness to choose. A coding harness connects an AI...",
+   "source": "CNCF",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-07T12:30:00+00:00",
+   "id": "45951607cfe568c6618c7190279fa90d556a821a584238b18b7d775f59de2d6a",
+   "tags": [
+    "ai",
+    "cloud-native",
+    "open-source"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-07T11:21:08+00:00",
+   "id": "89f391908513374ad248b1e210fc3aab6111cfc51e8d78884c984cbc5886fd13",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes",
+   "link": "https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "In this podcast episode, Ariadne Conill and Kavitha Daula from Edera detail how object capability-based bounded authority (OCAP) simplifies isolation by attaching authority directly to transferable capability objects rather than granting broad ambient permissions. For AI agentic workloads, this mechanism prevents credential leaking (such as OAuth 2 tokens) caused by prompt injection. By Ariadne Co",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-07T11:00:00+00:00",
+   "id": "dd2b7d7054815d813ca42a08887f436da2cb2954befc9e6c17e99340ed93b22b",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "Getting Heard When Reporting Bugs to Make an Impact",
+   "link": "https://www.infoq.com/news/2026/12/reporting-bugs-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "A glucose app switched between mmol/L and mg/dL without showing the unit. The bug was closed as \"works as designed\", and a user then collapsed. A tester's bug is an opinion; works as designed is a fact. A suggestion is putting things in writing and replacing severity scores with \"what's the worst outcome\" to be heard and make an impact. By Ben Linders",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-07T10:13:00+00:00",
+   "id": "29569d6b82e9cb099ec70d22fb477e455d14b695ebdad8d6ad81090f359b637f",
+   "tags": [
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+   "link": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments, while practitioners question its pause-at-limit model and lock-in. By Steef-Jan Wiggers",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-07T07:51:00+00:00",
+   "id": "590cfa29cba0f754ef52a6376555fd1260e9a1e6f1afb947f2296ffb5be8b8fd",
+   "tags": [
+    "architecture",
+    "cloud",
+    "databases",
+    "programming"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+   "link": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text. It adds bidirectional function calls, mixed component catalogs, and built-in accessibility. Renderers exist for React, Angular, Lit, Flutter and SwiftUI. Critics raise security concerns, and the Python SDK lacks helpers for the new calls. By Daniel Curtis",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-07T06:39:00+00:00",
+   "id": "1330e7614bf7fb3d2e83f7e88cdd3ea4896f4c5a0db0a32558d1997727feac87",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming",
+    "security"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "Harness Adapters for All, Now!",
+   "link": "https://huggingface.co/blog/harness-adapters-for-all",
+   "summary": "",
+   "source": "Hugging Face Blog",
+   "category": "AI & ML",
+   "published": "2026-12-07T00:00:00+00:00",
+   "id": "d46886757902f8d6781075dd49cbef8ab3284ae69bc3fbfe2f38f4563882c695",
+   "tags": [
+    "ai",
+    "open-source"
+   ],
+   "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
   {
    "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
    "link": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
