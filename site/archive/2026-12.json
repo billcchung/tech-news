@@ -1,7 +1,435 @@
 {
  "month": "2026-12",
- "updated": "2026-12-08T06:19:29.587725+00:00",
+ "updated": "2026-12-09T06:23:33.122047+00:00",
  "items": [
+  {
+   "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+   "link": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+   "summary": "Terraform Enterprise 2.1 introduces new capabilities to strengthen infrastructure governance, streamline automation, and simplify enterprise infrastructure operations.",
+   "source": "HashiCorp Blog",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-11T14:00:00+00:00",
+   "id": "156b61ace7782fc8eef609daba7b0384729be1ea9282aaa6bbf951b9062373a5",
+   "tags": [
+    "cloud",
+    "dev-tools"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+   "source": "KrebsOnSecurity",
+   "category": "Security & Privacy",
+   "published": "2026-12-09T00:42:14+00:00",
+   "id": "84f11d4a2f91842acc03f31d5e54965f36cb81ec423675ffd397d2b4c79fd1be",
+   "tags": [
+    "privacy",
+    "security"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
+   "link": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and $0.10 per million input tokens. Early tests show choice questions can confidently misroute off-topic inputs unless a scope check or \"other\" option is added. By H",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-08T20:49:00+00:00",
+   "id": "26200a0bc4e29211a68ea6134e0096e4e1fe71acd2e83b278576ab463a5c847e",
+   "tags": [
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "link": "https://huggingface.co/blog/allenai/specter3",
+   "summary": "",
+   "source": "Hugging Face Blog",
+   "category": "AI & ML",
+   "published": "2026-12-08T20:06:21+00:00",
+   "id": "4816f202c85eefc0393d95a32951162974955e95a06a2ba29d97fb1e07f4d3c3",
+   "tags": [
+    "ai",
+    "open-source"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+   "source": "Ars Technica",
+   "category": "General Tech",
+   "published": "2026-12-08T19:44:47+00:00",
+   "id": "c5d2b7d69242908a33630706d04c40fd20f5133164af4ede6cc1d6389717078d",
+   "tags": [
+    "ai"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Making sites using Cloudflare easier to find",
+   "link": "https://blog.cloudflare.com/ai-discovery/",
+   "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+   "source": "Cloudflare Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-08T19:06:08+00:00",
+   "id": "f90405b8c3619b86cfa76ed203cf1a703b014cc97c2b698ab63fbfa66da2066b",
+   "tags": [
+    "cloud",
+    "networking",
+    "security",
+    "web"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps",
+   "link": "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and AI capabilities. Based on a user's prompt, the Google AI Studio build agent generates clean, idiomatic Kotlin code and configures the necessary Google services. By Sergio De Simone",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-08T19:00:00+00:00",
+   "id": "d256dc90be566c3771fc8559ed8e0c6e78cacce6ebd4debde5fb2de060d384d6",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming",
+    "web"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses",
+   "link": "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Google DeepMind has open-sourced CellGemma, a biological foundation model that predicts how a cell's gene expression changes after a drug, gene edit, immune signal, or clinical treatment. The weights ship under Apache 2.0 on the Gemma 4 E4B architecture. Google DeepMind says the footprint is small enough for large virtual screens on a single workstation GPU, without a dedicated training cluster. B",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-08T18:47:00+00:00",
+   "id": "c8c201a5efaf02e0912c2ae87af987d288e00e3bc52705c43233f6cfe7e6a52b",
+   "tags": [
+    "architecture",
+    "hardware",
+    "programming"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+   "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+   "summary": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need. Until now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask Karpenter for capacity and wait until it was ready. Kueue v0.21 adds a CapacityBuffer admission che",
+   "source": "Kubernetes Blog",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-08T18:00:00+00:00",
+   "id": "2f270d1802324921fd58957e0bef7d426aa324a51e0e9a0ad9e1ae513781b265",
+   "tags": [
+    "ai",
+    "cloud-native",
+    "kubernetes",
+    "open-source"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "link": "https://openai.com/index/vulnerability-response-with-ai",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-08T18:00:00+00:00",
+   "id": "ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a",
+   "tags": [
+    "ai",
+    "research",
+    "security"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Building Twist, a multimodal content understanding platform",
+   "link": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
+   "summary": "An editor needs the romantic beat from a film's climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system. Three different teams with three different requirements, but with one shared dependency: Each of them needs a syste",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-08T17:00:00+00:00",
+   "id": "6ba62966572cc01c1e4d8e6201a536604380d82128498c60a147e80685811763",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
+   "link": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
+   "summary": "Authors: Bill Jia, VP Engineering; Ting Liu, VP Engineering Fellow; Daniel Jacobson, Product Manager Finding software bugs automatically only helps if engineering teams can land fixes just as fast. In a recent post on securing infrastructure code with agentic AI , the Google AI & Infrastructure team shared how we pair continuous pre-submit scanning in Mantis with specialized triage systems to catc",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-08T17:00:00+00:00",
+   "id": "a1ced6a58527ea2573211a3cd82803f8d2ec5e04f81b66bac0d198bb4ce1f579",
+   "tags": [
+    "ai",
+    "cloud"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "The ultimate Nano Banana 3 prompting guide",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
+   "summary": "Creativity starts with a prompt. Our earlier guide shared best practices for creating compelling images with Nano Banana 2 and Nano Banana Pro. Now, Nano Banana 3 is our best image model yet, built to give creatives more precision and control, including understanding individual objects, depth layers, typography, and brand details inside an image. Below are the prompting formulas, workflows, and vi",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-08T17:00:00+00:00",
+   "id": "4babdcd02a4d18fa138506c64a939b4586695b2aa822c543e564d455a43d13af",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Developer's guide to Nano Banana 3",
+   "link": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
+   "summary": "Nano Banana 3 is now available to developers in Gemini for business via the API . Building on the generation and editing foundations of earlier Nano Banana releases, this model introduces production-focused controls for resolution, layout, grounding, compositing, and post-processing. Nano Banana 3 expands what you can build across new areas: Higher resolution and flexible dimensions: Generate imag",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-08T17:00:00+00:00",
+   "id": "fe670faedee90076e4c5506576a4000a7c356065850391d876377bdec0dd49f3",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+   "summary": "Today, we're introducing Nano Banana 3 , our best and most precise image model yet: edit individual parts of an image, split visuals into reusable layers, output layered SVGs with live editable text via the API, and keep products and characters consistent edit after edit. For businesses, that means getting out of the pilot stage faster, and with better accuracy at scale. With Nano Banana 3, you ca",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-08T17:00:00+00:00",
+   "id": "3a0f51c51ec670d52322cc151af4c955816613b26924edac33d2c96a5d1cdcfd",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
+   "link": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+   "summary": "For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training data, live streaming updates, and low-latency online serving must all work together and stay consistent, even as model logic changes. For the global financial and payments platform Airwallex, coming up",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-08T17:00:00+00:00",
+   "id": "a282a017296f3178d5f4f377a9f1ca1a2766457b4f387847280fb2499c73c532",
+   "tags": [
+    "ai",
+    "cloud"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-08T17:00:00+00:00",
+   "id": "66e3763e1e9c90cbfe92cb4b8376656cfaec664cd39a675e26ec276ac3be5a35",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Cloud CISO Perspectives: The CISO’s role in focusing on preparedness, not panic",
+   "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/",
+   "summary": "Welcome to the first Cloud CISO Perspectives for December 2026. Today, Jeanette Manfra shares her guidance for CISOs who want to engineer systemic resilience for their organizations. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If you’re reading this on the website and you’d like to receive the email version, you can subscribe here . as",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-08T16:00:00+00:00",
+   "id": "7839ad6b8fa0b83f5747712ba57d5400d471ef9f710547b4adcd81b9c99e3fae",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Energy Systems for the Future",
+   "link": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+   "summary": "",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-08T15:54:39+00:00",
+   "id": "1e88eb27c2769140fb5c866f7770c4b5558008a61824360569ba5a1eb38135f2",
+   "tags": [
+    "research"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
+   "link": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four. By Anthony Alford",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-08T15:00:00+00:00",
+   "id": "982e4eb66aa2a40dac34988e7595c0dc99068ffad863f2ba550dd8aca8cbfd94",
+   "tags": [
+    "architecture",
+    "programming",
+    "research"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "The Download: The retro tech revival and AI’s communication problem",
+   "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-08T13:10:00+00:00",
+   "id": "56c3b167e40f6f7f607090cec5d67a10aee56679bd9cb50c65d9b1e639c6f80d",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Is your language runtime part of the app or part of the platform?",
+   "link": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/",
+   "summary": "Most of us never question the first line of a Dockerfile. FROM python:3.13 or FROM eclipse-temurin:25 feels like part of the application. But that line quietly decides who owns the runtime, how fast it gets patched,...",
+   "source": "CNCF",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-08T12:30:00+00:00",
+   "id": "2260742e2399c7ff809df75692789e18df289534a97a97f922b871e91f9ec84b",
+   "tags": [
+    "cloud-native",
+    "open-source",
+    "programming"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast",
+   "link": "https://www.infoq.com/news/2026/12/openai-performance-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "OpenAI has developed an autonomous performance engineering system that uses Codex agents to investigate and help resolve performance regressions across ChatGPT. By Craig Risi",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-08T12:00:00+00:00",
+   "id": "61d73fa21b81bc55206a8da5b3c755ed9bebeefa85548321a5b9f290fc68d29e",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Article Series: Engineering on Shifting Ground: Building Dependable AI Systems",
+   "link": "https://www.infoq.com/articles/engineering-shifting-ground-article-series/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "This series presents QCon AI Engineering capstone projects on building dependable AI systems despite variable outputs and changing models. Three articles cover adverse drug event extraction, suspicious activity report drafting, and Form I-9 reviews. They address reliability checks, evidence grounding, release gates, human review, and tamper-evident decision records. By Hien Luu",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-08T10:00:00+00:00",
+   "id": "569ec658822fda3bf5e957f0f6e5d63815ae5c18dd2da7ba61d60b6ea07da6df",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Why nostalgia and retro tech went mainstream this year",
+   "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+   "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers. As befits a streamer whose…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-08T09:40:15+00:00",
+   "id": "a4ed9ca98a74032c2f3b0512ee5bcf0fde48651b2f999101de35659d5647a5c1",
+   "tags": [
+    "research"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
+   "link": "https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Probabilistic AI models break traditional deterministic contracts - repeating the same input can yield different outcomes, making bugs irreproducible. This architectural blueprint shows engineering leaders how to wrap models in deterministic guardrails, enforce distributional guarantees, and emit content-addressed sealed decision manifests for auditable, EU AI Act-ready production workflows. By Ag",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-08T09:30:00+00:00",
+   "id": "da3fef8d914dfe744a662df52ad3638fe295d279ba048e3ba619f394898fa900",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
+   "link": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM endpoints among them. New AWS WAF API Security and AI Security rule groups add protection for the endpoints it finds. By Steef-Jan Wiggers",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-08T09:14:00+00:00",
+   "id": "6e0f5f767cf9f3d68b6dc97c27c1ce01849023f243748f77719598bbd5c2c8fb",
+   "tags": [
+    "ai",
+    "architecture",
+    "cloud",
+    "programming",
+    "security"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-08T08:00:00+00:00",
+   "id": "6e720a665ec56d087e1ee86924c5959bb16e8bee84b3fa1eca18044464737fa5",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "link": "https://openai.com/index/millennium-expands-openai-access",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-08T05:00:00+00:00",
+   "id": "9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "Post-quantum SSH on the Hub",
+   "link": "https://huggingface.co/blog/ssh-post-quantum",
+   "summary": "",
+   "source": "Hugging Face Blog",
+   "category": "AI & ML",
+   "published": "2026-12-08T00:00:00+00:00",
+   "id": "21baa3a3dd6fd4ff7e596c62423a06d9cad3fd4a1c25db01d0cd834e26bd4c8b",
+   "tags": [
+    "ai",
+    "open-source"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
   {
    "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
    "link": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
@@ -14,6 +442,21 @@
     "cloud"
    ],
    "first_seen": "2026-12-08T06:19:29.587725+00:00"
+  },
+  {
+   "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
+   "link": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
+   "summary": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems ? That’s a question the 2026 GenAI for Good Challenge seeks to answer. The competition, created by IEEE and the International Telecommunication Union , pushes teams to build AI solutions to problems identified by the United Nations in three",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-07T19:00:01+00:00",
+   "id": "f9db7d305a0ec4912840f38f6e656d20f8774c0c8611037991b28b1baa2ee0b8",
+   "tags": [
+    "ai",
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
   },
   {
    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -59,7 +502,7 @@
    "first_seen": "2026-12-08T06:19:29.587725+00:00"
   },
   {
-   "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
+   "title": "Chrome 154 Introduces Frame-Sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
    "link": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "summary": "Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers raised security concerns about unscoped opt-in and XSS. Firefox and Safari have not shipped support, so postMessage-based scripts remain necessary. By Daniel Curtis",
    "source": "InfoQ",
@@ -75,7 +518,7 @@
    "first_seen": "2026-12-08T06:19:29.587725+00:00"
   },
   {
-   "title": "JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag",
+   "title": "JEP 546 Lets ZGC Size its Own Heap in JDK 28, behind an Opt-In Flag",
    "link": "https://www.infoq.com/news/2026/12/jep-546-jdk-28/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "summary": "JEP 546 adds opt-in adaptive heap sizing to ZGC in JDK 28. With -XX:+ZAdaptiveHeapSizing, the collector sizes the heap itself within nearly all of physical memory, tunable via -XX:ZGCIntensity. It supplies the 2 MB initial heap behind JEP 545's startup gains. By A N M Bazlur Rahman",
    "source": "InfoQ",
@@ -602,6 +1045,36 @@
    "first_seen": "2026-12-05T06:18:06.347277+00:00"
   },
   {
+   "title": "Why Is Consul Moving to Post-Quantum TLS? Part 1: The NSA PQC Advisory and Consul 2.1",
+   "link": "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2",
+   "summary": "NSA's December 2026 advisory lists 6 actions toward post-quantum crypto. See how Consul 2.1 X25519MLKEM768 TLS maps to each, and why key exchange is first.",
+   "source": "HashiCorp Blog",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-04T08:00:00+00:00",
+   "id": "e871d237e1d096bdf8d1e7392113605cb83954461a176304f482131c892b23ee",
+   "tags": [
+    "cloud",
+    "dev-tools",
+    "networking"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
+   "title": "How Do You Turn On Post-Quantum TLS in Consul 2.1? Part 2: A Step-by-Step Guide",
+   "link": "https://www.hashicorp.com/blog/how-do-you-turn-on-post-quantum-tls-in-consul-21-part-2-a-step-by-step-guide",
+   "summary": "Enable X25519MLKEM768 hybrid key exchange in Consul 2.1 in 6 steps: inventory, upgrade, mesh TLS, agent TLS, verify the negotiated group, and roll back safely.",
+   "source": "HashiCorp Blog",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-04T08:00:00+00:00",
+   "id": "1ddac1d23878cfc1b9c3ee90ba6779a222a305f7d23e2000790984da32a8408b",
+   "tags": [
+    "cloud",
+    "dev-tools",
+    "networking"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
+  },
+  {
    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
    "link": "https://huggingface.co/blog/qwen4",
    "summary": "",
@@ -751,6 +1224,20 @@
     "research"
    ],
    "first_seen": "2026-12-04T06:19:51.820078+00:00"
+  },
+  {
+   "title": "From cryptographic risk to crypto-agility in five stages",
+   "link": "https://www.hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages",
+   "summary": "Explore a five-stage framework for managing cryptographic risk, strengthening crypto-agility, and preparing for post-quantum cryptography.",
+   "source": "HashiCorp Blog",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-03T17:00:00+00:00",
+   "id": "1f92cf73d50178b0125412cf5a54d7a40bd3b419bf6165d02152e148ea812bba",
+   "tags": [
+    "cloud",
+    "dev-tools"
+   ],
+   "first_seen": "2026-12-09T06:23:33.122047+00:00"
   },
   {
    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
