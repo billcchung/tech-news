@@ -1,7 +1,492 @@
 {
  "month": "2026-12",
- "updated": "2026-12-16T06:17:35.942936+00:00",
+ "updated": "2026-12-17T06:17:49.774808+00:00",
  "items": [
+  {
+   "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+   "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+   "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud. The post Sovereignty you can verify: How Microsoft and Intel® build trust into every layer appeared first on Microsoft Azure Blog .",
+   "source": "Azure Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-16T21:00:00+00:00",
+   "id": "434c11614d19729fa6eb06f2e74dea9967676acb0815069a210dd624421b9ba9",
+   "tags": [
+    "ai",
+    "cloud"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Treat Playbooks Like Code: Versioning and CI for Production Agents",
+   "link": "https://devops.com/treat-playbooks-like-code-versioning-and-ci-for-production-agents",
+   "summary": "Most teams would never edit a production service by hand and push the change live with no review, no tests and no way back. Then they open their agent platform, rewrite a playbook prompt in a text box, hit save and change production behavior for every user at once. The playbook is code. It decides […]",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-16T20:13:50+00:00",
+   "id": "ac0f5f6b9d0803368b3464e09ac24a7b3ff8e9fed38e88bd97fc1c85b7d9aaca",
+   "tags": [
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
+   "link": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
+   "summary": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to solicit their ideas. That is the aim of the IEEE Future Tech Explorers Challenge , which debuted this year. It sought hands-on, accessible, interactive learning resources des",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-16T19:00:01+00:00",
+   "id": "5eacef3801997d00b60b61cdc20c1b3a019773039bbb8edceac73919c5040e7b",
+   "tags": [
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Closing the loop from AI insights to action with one semantic model",
+   "link": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
+   "summary": "Many enterprises are ready to move beyond having AI answer questions to actually helping run the business. Yet the hardest part is still unsolved: taking an insight from an AI agent and using it to safely change live business systems. If you ask an AI agent today why deliveries slipped in the Midwest or why refund volume spiked overnight, it’ll give you a clear answer in seconds — but that comment",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-16T18:30:00+00:00",
+   "id": "7210297ebe72759ae558e34c9d4c665fdf8df3775124ca9a23b10398cbb91167",
+   "tags": [
+    "ai",
+    "cloud"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
+   "link": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
+   "summary": "Most AI demos assume your data sits neatly in one modern database behind one modern API. Anyone running production systems knows better. Enterprise records often span Oracle Autonomous AI Database , Exadata, Exascale, and Base Database Service on Oracle AI Database@Google Cloud . Many teams also run self-managed Oracle Database 19c on Compute Engine virtual machine (VM) instances. This post comple",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-16T17:00:00+00:00",
+   "id": "440294cd53efc39b395a41b0921f5d9f3f10b9d819a666cadedcdc787af2182a",
+   "tags": [
+    "ai",
+    "cloud",
+    "databases"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
+   "link": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
+   "summary": "Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every raw event in native data warehouse storage — or over-provisioning compute clusters just to survive memory spikes — quickly ",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-16T17:00:00+00:00",
+   "id": "8fe1fea25fddc24f353f033df31b9d8a53b1ca896bc1ad27c5b1288a506abe68",
+   "tags": [
+    "cloud",
+    "databases",
+    "observability"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+   "link": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
+   "summary": "Black Friday and Cyber Monday just wrapped up. If your streaming pipelines hit scaling lag during the surge (or stayed over-provisioned all week to play it safe), there is a better way to handle your next major traffic peak. Running real-time streaming pipelines at scale often forces data engineering teams into a difficult tradeoff: laggy reactive scaling or expensive idle capacity. Traditionally,",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-16T17:00:00+00:00",
+   "id": "ec16e481c7dbf169a16f17983795e55c2d499ec1d333c310582ce877901fc218",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+   "link": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+   "summary": "When you catch wind of a new multi-agentic workflow to try, or a new frontier model like Gemini 4 Neon launches, there’s real pressure (and excitement) to test it on your own work. These models and workflows might light up new avenues for your work, but applying those avenues to your enterprise work is another challenge entirely. How, and where, can you run these new models or workflows without us",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-16T17:00:00+00:00",
+   "id": "cf1abe59358fab83b20cf081e16fb850425808535caba2a550f246a9a976f1b8",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "The best of Cyber Defense Summit 2026, now on demand",
+   "link": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
+   "summary": "Threat actors in 2026 built networks of agents that can automate scans and accelerate operations — and in some cases, even compromise systems in under six hours. To help defenders stay ahead of today’s threats, Google Cloud gathered security experts, practitioners, and government leaders at our annual Cyber Defense Summit in Washington, D.C., to candidly share observations, engage in strategic dis",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-16T17:00:00+00:00",
+   "id": "8f235f2f2888b6433fdbba296db4f2f8e76f0801adf73744065776238d3bbc50",
+   "tags": [
+    "cloud",
+    "networking",
+    "security"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Which ADK runtime control to choose and when",
+   "link": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/",
+   "summary": "Agents rarely fail in production because of an issue with the model. For businesses moving agents from pilot projects every day, retries can create real financial and operational problems. A single malformed tool call can generate unexpected inference bills, delayed responses for other users, or stall a production launch. Teams building with Gemini and Agent Development Kit (ADK) on Google Cloud c",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-16T17:00:00+00:00",
+   "id": "6fa9cec45260eeec52bf13783c80e1d9efb17cbd15c1a73a4b868a7c7f6a1f57",
+   "tags": [
+    "ai",
+    "cloud"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
+   "link": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Zenbu-labs has released Pixel, an open-source toolkit for building graphical terminal applications with a TypeScript React API and a Rust rendering engine using the kitty graphics protocol. It includes a Chromium WebView component and supports macOS and Linux. Windows works through WSL. It also underlies the company's terminal-browser project. By Daniel Curtis",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-16T15:38:00+00:00",
+   "id": "43d041f3bbb3d35f2857de6d085c8d3893d8ed4a501bd3a6cf04400609dcdd7b",
+   "tags": [
+    "architecture",
+    "open-source",
+    "programming",
+    "web"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Accelerating research and scientific discovery in the agentic era",
+   "link": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/",
+   "summary": "In the high-stakes world of research, the most precious resource isn't funding or lab space – it’s time. For decades, the public sector and higher education institutions have operated as the primary engine for global innovation. Yet today, researchers confront a troubling reality: despite having access to exponential volumes of raw data, the actual pace of scientific breakthroughs has been deceler",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-16T15:00:00+00:00",
+   "id": "a38189096d1c4f34edf6823b0039d66c863b7b3168b5dea5f94b5ea778681105",
+   "tags": [
+    "cloud",
+    "research"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+   "link": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions, and support TypeScript and Rust implementations. By Leela Kumili",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-16T14:56:00+00:00",
+   "id": "d3eea6bdef12c9a61db49be0827c16a3779550fd323595efd91c67738bacfd03",
+   "tags": [
+    "ai",
+    "architecture",
+    "dev-tools",
+    "programming"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Broadcom Extends Curated Remediation Service to Additional Open Source Platforms",
+   "link": "https://devops.com/broadcom-extends-curated-remediation-service-to-additional-open-source-platforms",
+   "summary": "Broadcom extended TrueSource curated remediation to its Postgres, DocumentDB, MySQL, Valkey and RabbitMQ distributions, adding CVE scanning, AI-driven testing and bulk patching.",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-16T14:31:03+00:00",
+   "id": "ac571fe555d9abc6bcb01a1a7de7ca0cbfad476a5313ef9478af01ded3340ee6",
+   "tags": [
+    "ai",
+    "databases",
+    "dev-tools",
+    "observability",
+    "open-source",
+    "security"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+   "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-16T14:10:00+00:00",
+   "id": "e1b99d7fc4612952487570a47e20beb73ddf1886a9a2f3c9199422f486880bc6",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "A year in milliseconds: 2026 Radar Year in Review",
+   "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+   "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+   "source": "Cloudflare Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-16T14:01:07+00:00",
+   "id": "152f965aeb235bb3c850d059043676812dc48ac5c5c50c0f1c408e32b31b5056",
+   "tags": [
+    "cloud",
+    "networking",
+    "security",
+    "web"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+   "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
+   "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+   "source": "Cloudflare Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-16T14:00:00+00:00",
+   "id": "e0b820f12fcf6e8d064bcabeda2f944f9c440e164e1db6a43dc459ccd0db7140",
+   "tags": [
+    "cloud",
+    "networking",
+    "security",
+    "web"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+   "link": "https://blog.cloudflare.com/crawler-waste-freshness/",
+   "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+   "source": "Cloudflare Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-16T14:00:00+00:00",
+   "id": "f70c2bcbe43db695a7ea3f5327e446c9bda1e33a0e4c271dade57bd676ce2fb3",
+   "tags": [
+    "cloud",
+    "networking",
+    "security",
+    "web"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Bots have taken over the internet. The data confirms it",
+   "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-16T14:00:00+00:00",
+   "id": "c58100fb1a64f0b80ac8607197243012e3cafbf01d97f0f8f027126b43be9a09",
+   "tags": [
+    "research"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "We Used to Cover Tech for Geeks. Then It Became Everybody’s Beat",
+   "link": "https://devops.com/we-used-to-cover-tech-for-geeks-then-it-became-everybodys-beat",
+   "summary": "Michael Hirschorn spent a career in media and found Silicon Valley everywhere he looked. From my seat at Techstrong, I watched the rest of the world acquire a stake in what used to be our beat.",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-16T13:45:14+00:00",
+   "id": "00b3a928d6cf63cf85e703a8830d8fb4ab5453f3422688f943dead1799d6d0ed",
+   "tags": [
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Modernizing enterprise infrastructure for AI",
+   "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-16T13:30:00+00:00",
+   "id": "5f6f56d9fead80bc97097bd3504cae07d03561335dfc4fad0a18f03ccca5093d",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Making data security an advantage in the AI era",
+   "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-16T13:00:00+00:00",
+   "id": "a89db8f6c16f0d6afa8464315093fb8b2f61b1b073cb173849215b9ad581be1a",
+   "tags": [
+    "ai",
+    "research",
+    "security"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Your Login System is the Last Thing You Still Configure by Hand",
+   "link": "https://devops.com/your-login-system-is-the-last-thing-you-still-configure-by-hand",
+   "summary": "DevOps teams routinely manage infrastructure as code, yet identity providers often escape the same change controls. Using Keycloak as an example, this article explores how Terraform, transactional updates and version control can help prevent widespread login failures.",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-16T12:34:20+00:00",
+   "id": "b478fb8096f62eb5cb7b8ec5db4f3e0cefb42e52642c7981391bcc25d68f4016",
+   "tags": [
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem",
+   "link": "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/",
+   "summary": "KubeCon + CloudNativeCon North America 2026 in Salt Lake City marked an important milestone for the CNCF Neurodiversity community: one year of building connections, raising awareness, sharing experiences, and working towards a more inclusive cloud native...",
+   "source": "CNCF",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-16T12:30:00+00:00",
+   "id": "003ad1a05d5fbd172d45ae263ecd258d3fe35bef3da17be70cba964432129e51",
+   "tags": [
+    "cloud-native",
+    "open-source"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Hugging Face Memo Series",
+   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "summary": "",
+   "source": "Hugging Face Blog",
+   "category": "AI & ML",
+   "published": "2026-12-16T12:20:44+00:00",
+   "id": "b274f631b75044d1dbb70e3427f1616c52486d86c86a46c8c014d10eb264a4e0",
+   "tags": [
+    "ai",
+    "open-source"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Advancing sovereign hyperscaler innovation in Germany",
+   "link": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/",
+   "summary": "Effective digital sovereignty needs more than local data storage. Today’s organizations require auditable operational independence. Following the launch of the PREMI3NS blueprint with S3NS in France, Google Cloud and Thales are marking a foundational milestone in Germany: Google Cloud Dedicated has entered its operational transition phase, initiating early-access operations ahead of general availa",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-16T11:00:00+00:00",
+   "id": "b4074edab4f34fe2370407e1a4e325f0779339482c059ed032d254b83916dd31",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Presentation: Reliable Retrieval for Production AI Systems",
+   "link": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding non-textual temporal signals to prevent outdated retrieval, utilizing bootstrap statistical evals, and establishing continuous observability to survive strict banking governance. ",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-16T11:00:00+00:00",
+   "id": "1da8f3fe2b8f0412aa9c6205934c81b07412f4fc9118a1aaa3ee02514d33488f",
+   "tags": [
+    "ai",
+    "architecture",
+    "observability",
+    "programming"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Introducing AI @ Work",
+   "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+   "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-16T10:00:00+00:00",
+   "id": "f00b2799fda727fe131f36f1d8c604cd1c4ef7f6b5e3304eb161ab73d85aecb6",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
+   "link": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-boundary controls, audit logging, and canary tests in CI. A synthetic customer-support example and reference implementation demonstrate how these measures reduce data exposure. By Ad",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-16T09:00:00+00:00",
+   "id": "97e4bfb31015486baa34cfb46529a1f66cf5bf98346a527b32f5106816a1cd62",
+   "tags": [
+    "architecture",
+    "privacy",
+    "programming"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+   "link": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Jaeger, the CNCF-graduated distributed tracing project, has previewed its first integrated AI-assisted troubleshooting and GenAI observability experience. The experimental capabilities, available in Jaeger v2.22, combine an in-product natural-language assistant, native Model Context Protocol (MCP) tools, reusable diagnostic skills and specialised trace views for generative AI workloads. By Matt Sa",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-16T09:00:00+00:00",
+   "id": "fc44d4b5cd00a2e5c50117068a9f9a132ee5fe9bbed715de3f343f03f90544b3",
+   "tags": [
+    "ai",
+    "architecture",
+    "cloud-native",
+    "observability",
+    "programming"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Podcast: Venkat Subramaniam on Accountability And Why Paradigms Still Matter Even When the AI Writes the Code",
+   "link": "https://www.infoq.com/podcasts/paradigms-matter-ai-writes-code/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "In this episode, software design expert, author, and speaker Venkat Subramaniam emphasises that while AI tools can assist with code generation, developers remain fully accountable for system reliability, correctness, and architectural integrity. By Venkat Subramaniam",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-16T09:00:00+00:00",
+   "id": "b541c67cb321a5f012515753dbffb1b1551c2800103a49e1563a1a73f38b8342",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "AWS Assurance Automates Audit Evidence Across Accounts and AI Agents",
+   "link": "https://www.infoq.com/news/2026/12/aws-assurance-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "AWS has made AWS Assurance generally available, an AI-powered service that continuously collects audit evidence and maps it to more than 15 frameworks, including SOC 2 and FedRAMP. It scans Bedrock AgentCore agents, exposes an MCP server, and bills per Assurance Processing Unit, arriving months after Audit Manager entered maintenance mode. By Steef-Jan Wiggers",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-16T08:47:00+00:00",
+   "id": "38ffae6ab8a5f0a202e08bbb3e64b5b366a69b4f3ba27a605a30abcad3c7853e",
+   "tags": [
+    "ai",
+    "architecture",
+    "cloud",
+    "programming"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture",
+   "link": "https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Cloudflare has shared the engineering work behind scaling Artifacts, its Git hosting service, to more than 40 million repositories following a fivefold increase in just 90 days. The company now handles approximately 1.5 billion operations per month, with its growth driven largely by development platforms creating small, short-lived repositories on demand. By Matt Foster",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-16T07:00:00+00:00",
+   "id": "53b3e1f45b39e02bbff5f61e5d985dfa33e67656139733f2e32a9964cad9dfbf",
+   "tags": [
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
   {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
@@ -16,6 +501,64 @@
     "security"
    ],
    "first_seen": "2026-12-16T06:17:35.942936+00:00"
+  },
+  {
+   "title": "Kubernetes v1.38: The Lotus of the Heart",
+   "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+   "summary": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the strength of our development cycle and the vibrant support from our community. This release consists of 69 enhancements. Of t",
+   "source": "Kubernetes Blog",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-16T00:00:00+00:00",
+   "id": "91d7dfd4720659852aade4128ce012f0eaa967c27b8f75a5c4b423ce5b36cb29",
+   "tags": [
+    "cloud-native",
+    "kubernetes",
+    "open-source"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-16T00:00:00+00:00",
+   "id": "b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-16T00:00:00+00:00",
+   "id": "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360",
+   "tags": [
+    "ai",
+    "research",
+    "security"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "link": "https://huggingface.co/blog/tokenizers-v1-release",
+   "summary": "",
+   "source": "Hugging Face Blog",
+   "category": "AI & ML",
+   "published": "2026-12-16T00:00:00+00:00",
+   "id": "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6",
+   "tags": [
+    "ai",
+    "open-source"
+   ],
+   "first_seen": "2026-12-17T06:17:49.774808+00:00"
   },
   {
    "title": "Isolating, observing and controlling AI agents",
