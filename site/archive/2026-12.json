@@ -1,7 +1,592 @@
 {
  "month": "2026-12",
- "updated": "2026-12-18T06:16:58.957839+00:00",
+ "updated": "2026-12-19T06:15:23.195691+00:00",
  "items": [
+  {
+   "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+   "link": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+   "summary": "",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": null,
+   "id": "cc5653c5d85f7c415d3a12440c8452fdd940dbbb12371de480da9ab46b6436ac",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+   "link": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+   "summary": "",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": null,
+   "id": "40d88fae0ff30a0e0c56154c0041e04db686386434f5aed48cd37d96ef54e4c7",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+   "source": "Ars Technica",
+   "category": "General Tech",
+   "published": "2026-12-18T22:55:08+00:00",
+   "id": "c8b29c540f5d45244b517da3490115816ef222c2f6915a0e3429a8444fa98997",
+   "tags": [],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
+   "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
+   "summary": "As AI coding agents become more central to software development, enterprise teams scaling them across large codebases face rising token costs. AI agents aren’t always spending tokens to do valuable work. Too often, agents spend tokens on inefficient, multi-turn file scanning just to find the right code. To address this, we are introducing Spanner code graph (SpannerCG), an open-source code-graph i",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-18T21:30:00+00:00",
+   "id": "54c0130a11713aee3750dc7b4bbe4a9e3575a84b20a1cb0eed14439ff45c5dc7",
+   "tags": [
+    "ai",
+    "cloud",
+    "open-source"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
+   "link": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
+   "summary": "In modern business, speed is the ultimate differentiator. Across every sector, organizations are rapidly adopting agents, workflows, and dynamic cloud architectures to outpace competition. However, innovation can’t act as an enterprise growth engine without foundational, proactive security. When software iterates in near-real time and agents execute business logic autonomously, legacy security pla",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-18T20:30:00+00:00",
+   "id": "e4bf2dc90354628bb6ffc0d6cd7aaadea8f84936085c77988a018c81b6eeeaec",
+   "tags": [
+    "cloud",
+    "security"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
+   "link": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
+   "summary": "Deploying a conversational agent is only part of preparing it for production. Once real users interact with a multi-step system, models can drift from brand guidelines, pass incorrect parameters to external tools or return answers that conflict with retrieved facts. Without continuous evaluation, teams might not discover those errors until customers report them. To identify those issues as they oc",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-18T20:00:00+00:00",
+   "id": "cdd584ef25dd40dad7726bef7c14e0ceae5def258ab9401bb5f288341f260d57",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Powering Progress With Renewable Energy",
+   "link": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+   "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arlington Title Electrical engineering professor and department chair Member grade Life Fellow Alma mat",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-18T19:00:01+00:00",
+   "id": "db3b23ddd30612138b95fce0082349ac45c125164a0e4eb01d39f5c2c06ad11e",
+   "tags": [
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+   "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+   "summary": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys . The existing implementation crea",
+   "source": "Kubernetes Blog",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-18T18:30:00+00:00",
+   "id": "7ccde7e8bd96c4c3d1b52d658b1d73dd08dc50c30b865ccb48e4c689381a2270",
+   "tags": [
+    "cloud-native",
+    "kubernetes",
+    "open-source"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+   "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+   "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+   "source": "Ars Technica",
+   "category": "General Tech",
+   "published": "2026-12-18T17:23:52+00:00",
+   "id": "076321db589fdd4c34ab45492e712b0fdc641406149c031a970837900c8cef67",
+   "tags": [],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Strengthening security through modernization",
+   "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+   "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all. The post Strengthening security through modernization appeared first on Microsoft Azure Blog .",
+   "source": "Azure Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-18T17:00:25+00:00",
+   "id": "10bfcaffad0703003657d386d860a27faba3befaf49caecf669a288696ba59d7",
+   "tags": [
+    "cloud",
+    "security"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "What’s new with Google Cloud",
+   "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+   "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block <ListValue: []> Dec 14 - Dec 18 Develo",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-18T17:00:00+00:00",
+   "id": "d38b64296c7190bdeefcd18f395a8756cf5bd678a216525d01fadbc6cb71c0b4",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-07-12T10:59:18.257168+00:00"
+  },
+  {
+   "title": "88+ top gen AI how-to guides for enterprise",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+   "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Generative media: Nano Banana 3, Veo 3.1, Gem",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-18T17:00:00+00:00",
+   "id": "b9ccc82edf434c203effea2c604e2fe0c5834deded7a886550d2c64b335df38c",
+   "tags": [
+    "ai",
+    "cloud"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Interoperability and choice in the agentic era",
+   "link": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/",
+   "summary": "Public sector IT leaders face a familiar pitfall: feeling locked into massive, complex software bundles. For state, local, education, and federal agencies bound by rigid procurement cycles, looming renewals bring rising costs, inflexible licensing, and the challenge of untangling deeply embedded legacy systems. Driving value in the agentic era requires more than just layering new tools on top of o",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-18T17:00:00+00:00",
+   "id": "e50b7973cc9a773b8bb671b251e39399e3069a1c30697812eb6a062b82abea9f",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+   "link": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+   "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise data. Because Looker compiles every query using LookML , its semantic modeling language, answers stay grounded in consis",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-18T17:00:00+00:00",
+   "id": "99f51489aceebc7a4969206c872bacec117c5f93f3a3e0bd29116991b9058037",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "The year in Google Cloud - 2026",
+   "link": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
+   "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by practical engineering guides, infrastructur",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-18T17:00:00+00:00",
+   "id": "1717f5d65554f438574999f16d9ec0185c348c28217d7f9db3bbaa1918f3ae39",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Observing BGP during an RPKI outage",
+   "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+   "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+   "source": "Cloudflare Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-18T16:45:08+00:00",
+   "id": "fbdbf84a44f17930d9a214c6609832fbd8c0f4d7cb82d0ac27920d0a9291b260",
+   "tags": [
+    "cloud",
+    "networking",
+    "security",
+    "web"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
+   "summary": "Google Cloud and the Seattle-based Ai2 ( Allen Institute for AI ) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Ai2 owned the architecture, Dolma data, training recipe, and evaluations. Google Cloud provided TPU v4 capacity and tuned JAX, MaxText, custom Pallas kernels, Cloud Pathways, and Google Kubernetes Engine. Starting before step zero, we ran architecture co-de",
+   "source": "Google Cloud Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-18T16:30:00+00:00",
+   "id": "13501995de065b1852c182f4031fcd71ae5f5cbaaf089afd93d895bf9fd31b7b",
+   "tags": [
+    "ai",
+    "architecture",
+    "cloud",
+    "kubernetes"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
+   "link": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynote covered task-scoped grants that narrow as they are delegated, revocation that services actually check and verified loops in which an agent earns each permission with evidence. By Andrew Hoblitzell",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-18T16:18:00+00:00",
+   "id": "df08110b1080d738900740108e50a585f0a8a29615e10efe6f774f3e1b738b0e",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "AI Is Rewriting the Financial Services Modernization Playbook",
+   "link": "https://devops.com/ai-is-rewriting-the-financial-services-modernization-playbook",
+   "summary": "How financial institutions can accelerate transformation, reinvent software development and embed security from the start.",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-18T15:16:45+00:00",
+   "id": "c64956e0096b0dacc5257acfb2b12f4cf8a64726fda70a73a62920ba9c044761",
+   "tags": [
+    "ai",
+    "dev-tools",
+    "observability",
+    "security"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
+   "link": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "LinkedIn introduced Database Pin, a per-entity routing mechanism for migrating financial systems from Oracle to MySQL without downtime. The approach uses short-lived records, bidirectional replication, and feature flags to preserve read-after-write consistency while gradually moving live traffic. By Leela Kumili",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-18T14:16:00+00:00",
+   "id": "40dea8bf33f35a20a3c7a3dafc3664bbdc52016f3364a5e6c7faebb6a53a061a",
+   "tags": [
+    "architecture",
+    "databases",
+    "programming"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Why Tonga Is Betting on Underwater Volcano Power",
+   "link": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+   "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to something that sounds straight out of Jules Verne: an underwater power plant that harnesses heat from a su",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-18T14:00:01+00:00",
+   "id": "58b31395e20b68272a9462c33a83f3f2f02e1764d6061ee78ba5006df9758d1d",
+   "tags": [
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "The Download: Changing Hollywood’s longevity narrative",
+   "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-18T13:10:00+00:00",
+   "id": "37791492fad4c7118f3d5c5fd3f52df43f49d53be1b561604e52face4fb483ae",
+   "tags": [
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Istio PQC Update",
+   "link": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/",
+   "summary": "Discussion regarding the recent NSA advisory on post-quantum cryptography and its implications for Istio. The Istio Product Security Working Group (PSWG), Steering Committee and Technical Oversight Committee would like to acknowledge and discuss the recent NSA...",
+   "source": "CNCF",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-18T12:30:00+00:00",
+   "id": "d94191697cfedcb5653ab3676249d7faaae1b4d07a54dd29291c8557811a2f30",
+   "tags": [
+    "cloud-native",
+    "open-source",
+    "security"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+   "link": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-18T12:00:00+00:00",
+   "id": "9b9373a31c3f8dd1f69d2384653811f1a3599fae68ec176f4acf4f5e337e4ade",
+   "tags": [
+    "ai",
+    "architecture",
+    "dev-tools",
+    "programming",
+    "security"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-18T11:30:00+00:00",
+   "id": "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
+   "tags": [
+    "ai",
+    "privacy",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Presentation: Use For",
+   "link": "https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Ethan Brierley shares an origin-based model for mastering Rust lifetimes using Polonius and sets of loans. Moving beyond basic scope lines, he breaks down the mechanics of referencing, covariance, contravariance, and invariance across structs and function pointers. Learn how higher-ranked trait bounds (for ) and DeserializeOwned enable safe, high-performance systems and robust API contracts. By Et",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-18T11:00:00+00:00",
+   "id": "31571da7f32c8b72244d808e1591aa345bf9613f6035f68164a55ee74699334a",
+   "tags": [
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Grafana Cloud Agent Observability Reaches GA",
+   "link": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Grafana Labs has made Agent Observability generally available in Grafana Cloud. The service monitors and evaluates AI agents. It also provides guards and pre-release experiments. It accepts spans that follow OpenTelemetry’s generative AI semantic conventions, so teams with existing instrumentation do not need a proprietary SDK. By Claudio Masolo",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-18T10:00:00+00:00",
+   "id": "2d12eb4e032f0be904c9611f6183707fc5b6376ed8f4f3ec3208a66cddac0866",
+   "tags": [
+    "ai",
+    "architecture",
+    "observability",
+    "programming"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Why people aren’t always on board with longevity research",
+   "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+   "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-18T10:00:00+00:00",
+   "id": "6b8acd2a1d0146d5aea6219f8ad84b376a287cc7822b49280d85957f50ae8048",
+   "tags": [
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "The shocking methane math of the data center boom",
+   "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+   "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-18T10:00:00+00:00",
+   "id": "0c2f70b222ec04093604d89add95b19430327d5ce30dce996cbc35ffdf307f43",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "The Hidden Cost of Open Vulnerabilities: What Unfixed Flaws Really Cost Engineering Teams",
+   "link": "https://devops.com/the-hidden-cost-of-open-vulnerabilities-what-unfixed-flaws-really-cost-engineering-teams",
+   "summary": "The true cost of unresolved vulnerabilities extends beyond the risk of a security breach. Repeated triage, engineering interruptions and compliance obligations can turn unmanaged security findings into a persistent drain on productivity.",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-18T09:29:07+00:00",
+   "id": "bf6e92ef21936f6a7a3559370addd8fc7c1751fe7641bcade4a309526ab76f2f",
+   "tags": [
+    "dev-tools",
+    "observability",
+    "security"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+   "link": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "During a migration from WebSphere on Java 8 to Tomcat on OpenShift, sustained load testing revealed garbage collection pauses of about 500 ms and erratic p99 response times. The authors trace the problem to CompletableFuture fan-out without a dedicated executor, MDC context left on pooled threads, and a non-thread-safe HashSet, then walk through the three targeted fixes. By Raju Challagundla, Dhar",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-18T09:00:00+00:00",
+   "id": "91b2e900bd0dfcd5e663871a6e8088f901faa342c64274ef88646923230f80fd",
+   "tags": [
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Grafana's Notebooks Put Investigation Evidence in One Document",
+   "link": "https://www.infoq.com/news/2026/12/grafana-notebooks/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Grafana Labs has released Notebooks, a feature that brings charts, queries and written findings together in a single shareable document. It is intended to deal with the frequent scenario where investigations often begin with a question about a deployment or an alert, resulting in a scattered troubleshooting approach over multiple different interfaces. By Matt Saunders",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-18T09:00:00+00:00",
+   "id": "2b707cf4124b42503385091b7650a93d6110415148691960875bfbea054c04b5",
+   "tags": [
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Podcast: Clear, Relevant, Actionable: Practical Tips For Technical Communicators",
+   "link": "https://www.infoq.com/podcasts/why-technical-people-struggle-communicate/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "In this podcast, Shane Hastie, Lead Editor for Culture & Methods, spoke to Neil Thompson about what his research across hundreds of Teach the Geek Podcast interviews reveals about why technical people struggle to communicate, the communication maturity model from individual contributor to CTO, and practical tips for clear, relevant, and actionable presentations. By Neil Thompson",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-18T09:00:00+00:00",
+   "id": "18a25807ace6fcbf05ba8c39598ee23cd4c3cdd4eac352bb57256cf1baa89749",
+   "tags": [
+    "architecture",
+    "programming",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Continuous Integration Needs Layered API Testing: What Each Layer Catches and Which Should Block a Merge",
+   "link": "https://devops.com/continuous-integration-needs-layered-api-testing-what-each-layer-catches-and-which-should-block-a-merge",
+   "summary": "A successful build and passing unit tests do not guarantee that an API behaves as expected. A layered testing strategy helps DevOps teams detect breaking changes, verify dependencies and prevent production failures without unnecessarily slowing software delivery.",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-18T08:35:34+00:00",
+   "id": "bae1f7b8fa7ff800c1c8eea59558f62fdb8219bfa4981923ea56610b1454ba87",
+   "tags": [
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Attestation-Aware Deployment: Bringing Confidential Computing Into Your CI/CD Pipeline",
+   "link": "https://devops.com/attestation-aware-deployment-bringing-confidential-computing-into-your-ci-cd-pipeline",
+   "summary": "Confidential computing introduces new responsibilities for DevOps teams. From reproducible enclave builds to attestation-based secret management, secure software delivery requires a verifiable chain connecting source code, deployed workloads and authorized access.",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-18T08:26:57+00:00",
+   "id": "ab85725ef6f37ae64b4a27cedca52df453a22cf7b55a90d296dfd88f42417260",
+   "tags": [
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Stop Reinventing the Wheel: Throwaway Demos vs. Software That Lasts",
+   "link": "https://devops.com/stop-reinventing-the-wheel-throwaway-demos-vs-software-that-lasts",
+   "summary": "AI-powered vibe coding makes building software remarkably easy, but generating code is only the beginning. Developers must balance rapid experimentation with long-term maintainability, reliability and meaningful contributions to open source.",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-18T08:19:44+00:00",
+   "id": "fd526f7d3b3cf0e9c6f0472a62ae7b506203b92a4703fef9a4df7a9538cbb1ba",
+   "tags": [
+    "ai",
+    "dev-tools",
+    "observability",
+    "open-source"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "The Incident Ticket Is Closed. Who Verified the Fix?",
+   "link": "https://devops.com/the-incident-ticket-is-closed-who-verified-the-fix",
+   "summary": "Closing an incident ticket does not necessarily mean the underlying security risk has been resolved. Organizations must verify that corrective actions work, remain effective across deployments and deliver measurable improvements in security posture.",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-18T08:11:17+00:00",
+   "id": "eb6d8b09339783305c6ccc3dbca7139bb08f3e99f7a2148c0cfd1fadbdc7ad86",
+   "tags": [
+    "dev-tools",
+    "observability",
+    "security"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "How we built Intelligent UI in ChatGPT",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-18T08:00:00+00:00",
+   "id": "88243b2551bd3a7bd598ae39367eb34c85d84f73edfe6f007b0c220e0c760908",
+   "tags": [
+    "ai",
+    "dev-tools",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-18T08:00:00+00:00",
+   "id": "59a3bc9939b05d6be576fd5ba5ef2c0e1ebd43a8bf11d7e72caa69cf3a495dc2",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+   "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+   "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation",
+   "source": "Google Project Zero",
+   "category": "Security & Privacy",
+   "published": "2026-12-18T08:00:00+00:00",
+   "id": "a60d341161c6b7114b40f15427173fb9862244565668b0c6fe289bfe504cc03f",
+   "tags": [
+    "networking",
+    "research",
+    "security"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "GitHub Noodles Gives Developers and Coding Agents a Shared Place to Plan",
+   "link": "https://devops.com/github-noodles-gives-developers-and-coding-agents-a-shared-place-to-plan",
+   "summary": "GitHub is moving AI-assisted software development upstream with Noodles, a collaborative workspace that connects project planning, architectural decisions and prototypes directly to code. Meanwhile, expanded Copilot capabilities bring new opportunities and governance challenges for engineering teams.",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-18T07:50:17+00:00",
+   "id": "f7f047d1d83b0ea98b6899583bd535fa548437703b2ca872f4ba8c26d8d152ff",
+   "tags": [
+    "ai",
+    "architecture",
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
   {
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -45,6 +630,77 @@
     "cloud"
    ],
    "first_seen": "2026-12-18T06:16:58.957839+00:00"
+  },
+  {
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-18T00:00:00+00:00",
+   "id": "5bd559d3620895a8d14f1b8d6d49da251f77dd161633872d0d346daa4bad5349",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "link": "https://openai.com/business/customer-stories/qodo",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-18T00:00:00+00:00",
+   "id": "cafa28babd98a68fd2cb6f83841fc1d7e16563efa689b10a0551cb830f073b84",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "Market beyond your means",
+   "link": "https://openai.com/index/market-beyond-your-means",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-18T00:00:00+00:00",
+   "id": "d83a856607b58afde171dc2794f487a0af217e3f32f1498bbb5796650755a056",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "From better models to faster inference with Etched",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-18T00:00:00+00:00",
+   "id": "30bc467cf00aa22895aa281c0ff961cff00c559abb4cd26957464d22fe0b9183",
+   "tags": [
+    "ai",
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "summary": "",
+   "source": "Hugging Face Blog",
+   "category": "AI & ML",
+   "published": "2026-12-18T00:00:00+00:00",
+   "id": "69748ed582278ac19b50f77da7481342db8340b5dcbeb1b8a9289c3c9e085552",
+   "tags": [
+    "ai",
+    "open-source"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
   },
   {
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -222,6 +878,20 @@
     "research"
    ],
    "first_seen": "2026-12-18T06:16:58.957839+00:00"
+  },
+  {
+   "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+   "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+   "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog .",
+   "source": "Azure Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-17T17:00:00+00:00",
+   "id": "2c10b9dd47dbac3166e961babebadfa3b48759e0fd6bcad5021bdf9148c522f5",
+   "tags": [
+    "ai",
+    "cloud"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
   },
   {
    "title": "Azul Adds Self-Managed Edition of Platform for Assessing Java Security Risks",
@@ -550,6 +1220,20 @@
    "first_seen": "2026-12-17T06:17:49.774808+00:00"
   },
   {
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "summary": "",
+   "source": "Google DeepMind",
+   "category": "AI & ML",
+   "published": "2026-12-16T20:03:38+00:00",
+   "id": "426d0015ac9915237d670771b8358e1381d0be7482963a410ca2abd077a2e9fd",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
    "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
    "link": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
    "summary": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to solicit their ideas. That is the aim of the IEEE Future Tech Explorers Challenge , which debuted this year. It sought hands-on, accessible, interactive learning resources des",
@@ -661,6 +1345,20 @@
     "cloud"
    ],
    "first_seen": "2026-12-17T06:17:49.774808+00:00"
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "summary": "",
+   "source": "Google DeepMind",
+   "category": "AI & ML",
+   "published": "2026-12-16T16:00:35+00:00",
+   "id": "4cebee8e00bfdb0d777c3d233e5e45cf1edb306e3a08ed9decd6c5e5e63e66c5",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
   },
   {
    "title": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run inside the Terminal",
@@ -1111,6 +1809,20 @@
    "first_seen": "2026-12-16T06:17:35.942936+00:00"
   },
   {
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "summary": "",
+   "source": "Google DeepMind",
+   "category": "AI & ML",
+   "published": "2026-12-15T18:01:30+00:00",
+   "id": "f32437f6f03eec581593db0143720b9ea4cfd349e5b37364bc248291e8bdf573",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
+  },
+  {
    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
    "summary": "",
@@ -1153,6 +1865,20 @@
     "security"
    ],
    "first_seen": "2026-12-16T06:17:35.942936+00:00"
+  },
+  {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "summary": "",
+   "source": "Google DeepMind",
+   "category": "AI & ML",
+   "published": "2026-12-15T17:53:30+00:00",
+   "id": "c6f69cb6981c8bfd8f3562b8ed9ce72ffac425d67a79510460408759c8b49d87",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
   },
   {
    "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
@@ -1362,6 +2088,20 @@
     "programming"
    ],
    "first_seen": "2026-12-16T06:17:35.942936+00:00"
+  },
+  {
+   "title": "Gemini Decision 2: A frontier decision model",
+   "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "summary": "",
+   "source": "Google DeepMind",
+   "category": "AI & ML",
+   "published": "2026-12-15T09:55:26+00:00",
+   "id": "33f75fa8623c51b024d4cc1cc44ad641e11ebcb3c2e0ad4f134c343594e8db03",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
   },
   {
    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
@@ -2274,19 +3014,6 @@
     "programming"
    ],
    "first_seen": "2026-12-12T06:21:36.976613+00:00"
-  },
-  {
-   "title": "What’s new with Google Cloud",
-   "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-   "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block <ListValue: []> Dec 7 - Dec 11 Handle ",
-   "source": "Google Cloud Blog",
-   "category": "Cloud & Infrastructure",
-   "published": "2026-12-11T17:00:00+00:00",
-   "id": "d38b64296c7190bdeefcd18f395a8756cf5bd678a216525d01fadbc6cb71c0b4",
-   "tags": [
-    "cloud"
-   ],
-   "first_seen": "2026-07-12T10:59:18.257168+00:00"
   },
   {
    "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
@@ -3883,6 +4610,20 @@
     "research"
    ],
    "first_seen": "2026-12-11T06:23:45.110012+00:00"
+  },
+  {
+   "title": "Introducing Gemini Helium",
+   "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "summary": "",
+   "source": "Google DeepMind",
+   "category": "AI & ML",
+   "published": "2026-12-08T14:20:38+00:00",
+   "id": "225b3409f5f46e705488867f839b290f42c4dd1f7ca665d393e34a7a87e847de",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-19T06:15:23.195691+00:00"
   },
   {
    "title": "The Download: The retro tech revival and AI’s communication problem",
