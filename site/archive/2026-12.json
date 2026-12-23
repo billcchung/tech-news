@@ -1,7 +1,278 @@
 {
  "month": "2026-12",
- "updated": "2026-12-22T06:18:51.526158+00:00",
+ "updated": "2026-12-23T06:18:01.329310+00:00",
  "items": [
+  {
+   "title": "Introducing Autonomous WAF: The attack is in the pattern",
+   "link": "https://blog.cloudflare.com/autonomous-waf/",
+   "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+   "source": "Cloudflare Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-22T20:50:57+00:00",
+   "id": "d3de2dde974b082de023cfb81431197f05f9ac082d4da9df72bf758b7e17eaa6",
+   "tags": [
+    "ai",
+    "cloud",
+    "networking",
+    "security",
+    "web"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "link": "https://openai.com/index/chatgpt-financial-services-updates",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-22T19:00:00+00:00",
+   "id": "485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+   "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+   "summary": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a profile that you published to a registry. The container runtime merges the pulled profi",
+   "source": "Kubernetes Blog",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-22T18:30:00+00:00",
+   "id": "b7535667cc3d507227c8ea8c8c720e750d9d51e61df8bd42a33bee1f6ff31d3a",
+   "tags": [
+    "cloud-native",
+    "kubernetes",
+    "open-source"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "How we built UDP flood protection for Cloudflare Realtime",
+   "link": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+   "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+   "source": "Cloudflare Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-22T18:28:16+00:00",
+   "id": "183ab94cf7e30ed403e763fb1edabdf9b069283f7a7da9527c7413eca85cbda8",
+   "tags": [
+    "cloud",
+    "networking",
+    "security",
+    "web"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+   "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+   "source": "Cloudflare Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-22T17:10:18+00:00",
+   "id": "f956ba8ff4f6aa6c4372de80a4880d743810bc12ebf1c4dc337ef46462a335ca",
+   "tags": [
+    "ai",
+    "cloud",
+    "networking",
+    "security",
+    "web"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "Didn’t We Already Build a Software Factory?",
+   "link": "https://devops.com/didnt-we-already-build-a-software-factory",
+   "summary": "The AI industry is discovering Henry Ford. Perhaps it should spend a little more time studying Toyota.",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-22T14:50:11+00:00",
+   "id": "cd6db5b1f5f3dcae29de74577f65643100d82fdd7639579e716dbbb9549fadff",
+   "tags": [
+    "ai",
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
+   "link": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Anthropic redesigned code review after pull request volume surged. It built Claude Approvals, a beta policy engine that routes changes to zero, one, or two human reviewers and runs daily audits of production outcomes. By November 2026, 96 per cent of changes needed one reviewer or fewer, reverts fell from 4.9 to 1.6 per 1000 merges, and approval waits shortened. By Olimpiu Pop",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-22T14:14:00+00:00",
+   "id": "4dfa65c7d7f1c3f639e5be6821317e324fef911b268a932bd734c3a62c5f7f08",
+   "tags": [
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "AI’s Next New Thing Could Be an Old Idea",
+   "link": "https://spectrum.ieee.org/recurrent-neural-network",
+   "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. According to that 2017 paper, transformers allowed for “dispensing with recurrence…entirely.” But recentl",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-22T14:00:01+00:00",
+   "id": "3f59a63a234894ca09ca9e90e3150640d35a9f0c11858b1391c2fda0b840116e",
+   "tags": [
+    "ai",
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+   "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-22T13:10:00+00:00",
+   "id": "a05132543a45826558897604d27e13ca29c9279cb83c4c227c1790ebfe67e8e7",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
+   "link": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimizer on a baseline agent, AWS showed it improved pass rate and token usage on τ²-bench telecom and other benchmarks. By Anthony Alford",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-22T13:00:00+00:00",
+   "id": "b0536c89a54663ce5621b7cc451400e3f73c576981570b8bb3697d6c6b27a54e",
+   "tags": [
+    "architecture",
+    "cloud",
+    "programming",
+    "research"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
+   "link": "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/",
+   "summary": "Team tracks to Salt Lake City KubeCon + CloudNativeCon North America 2026 brought the community back to Salt Lake City. It was my first trip to North America, and after a 15-hour flight, I joined my...",
+   "source": "CNCF",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-22T12:00:00+00:00",
+   "id": "5b45cdaef5ced5da8560c9fe35891aae4fe728bf4cbc2d227610e93be01e94c9",
+   "tags": [
+    "cloud-native",
+    "observability",
+    "open-source"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "link": "https://openai.com/index/openai-safety-cases-update",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-22T12:00:00+00:00",
+   "id": "bcb138e2775990be6991134609da10ff5fd28a9a6e2fe1ffd80cf02ee21f8f94",
+   "tags": [
+    "ai",
+    "observability",
+    "research"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "AI in science: 5 existential questions, answered",
+   "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-22T10:00:00+00:00",
+   "id": "4caad70aeebeb5e081c026cc0ed2278e693e004072284ccc57c04bb2d7010dc9",
+   "tags": [
+    "ai",
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "MIT Technology Review’s most popular stories of 2026",
+   "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+   "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold,…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-22T10:00:00+00:00",
+   "id": "c51bed45baba837836d2b1c26b8b804d799150df95e5efae908f6552c7318470",
+   "tags": [
+    "research"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz",
+   "link": "https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Modernizing legacy systems starts with discovery - and AI agents can speed it up without replacing human judgment. This Apache OFBiz case study covers anchoring scope to business goals, having agents write repeatable scanners instead of reading code directly, uncovering hidden ECA and shared-data coupling, and extracting a first capability safely through parallel runs and simple rollbacks. By Asho",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-22T09:00:00+00:00",
+   "id": "a069a7bcaf73414c96931e9f6565243214a4f166b2cad43a91c150ea1226d012",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "Inside Honeycomb's Move From Lambda Functions to Managed Instances",
+   "link": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Honeycomb, the observability vendor, has published an account of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which runs Lambda execution environments on EC2 capacity chosen by the customer. The post, Outgrowing Lambda Functions, Not Lambda, was written by Liz Fong-Jones, Technical Fellow at Honeycomb. This reduced costs by up to 56%. By Matt Saun",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-22T09:00:00+00:00",
+   "id": "ffcd91831e73e6366e6784631c74eee74ebe8eacf19dee4bfa17047c98b3e868",
+   "tags": [
+    "architecture",
+    "cloud",
+    "observability",
+    "programming"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "Chrome 157 Ships HTML-in-Canvas: Letting Live DOM Render Inside 2D, WebGL and WebGPU Scenes",
+   "link": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Chrome 157 ships the HTML-in-Canvas API by default, letting developers draw live, interactive HTML inside canvas elements in 2D, WebGL and WebGPU. Drawn content stays accessible and supports text selection and Find in Page. Edge follows through Chromium. Firefox and Safari lack support, and Mozilla has raised fingerprinting concerns. By Daniel Curtis",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-22T08:23:00+00:00",
+   "id": "5ac41fca303244d33b8d725a810776e903ba8547c02699ce66901ef0f374cbcb",
+   "tags": [
+    "architecture",
+    "programming",
+    "web"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "Opening an OpenAI Office in Canada",
+   "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-22T00:00:00+00:00",
+   "id": "f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
   {
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
    "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
@@ -309,6 +580,19 @@
     "research"
    ],
    "first_seen": "2026-12-22T06:18:51.526158+00:00"
+  },
+  {
+   "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+   "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+   "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog .",
+   "source": "Azure Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-21T14:00:00+00:00",
+   "id": "2a40785ccd65ff12a4e912417a88cdd24c9a629e51b0e5c8f5757f283e44b167",
+   "tags": [
+    "cloud"
+   ],
+   "first_seen": "2026-12-23T06:18:01.329310+00:00"
   },
   {
    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
