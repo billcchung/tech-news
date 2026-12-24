@@ -1,7 +1,356 @@
 {
  "month": "2026-12",
- "updated": "2026-12-23T06:18:01.329310+00:00",
+ "updated": "2026-12-24T06:17:54.770983+00:00",
  "items": [
+  {
+   "title": "Why Our Server Won’t Let a School Bus Trip Close Early",
+   "link": "https://devops.com/why-our-server-wont-let-a-school-bus-trip-close-early",
+   "summary": "School transportation safety failures can share a pattern: a required step existed, and the workflow let someone skip it. I ran into this building a platform for school bus operators (disclosure: I co-founded the company). A bus run has steps that must happen: a pre-trip inspection, a check at every stop, and a sweep at […]",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-24T01:07:57+00:00",
+   "id": "ee4b3204ad1c7743b4aff162549974f3426b4f04169da2ec1feac598e121a6e0",
+   "tags": [
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+   "link": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codebase readiness as the main bottleneck. By Mark Silvester",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-23T22:00:00+00:00",
+   "id": "1e0198aae76cc4f6c668684c8614e5157a275c702be46af63f09cb59ea3c549c",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+   "link": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platforms from a single source. By Sergio De Simone",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-23T21:00:00+00:00",
+   "id": "f47a737c010a5c7403d500c73c39f755f2511789434f6404bfc9dfb3d6c572cb",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+   "link": "https://blog.cloudflare.com/tepd-disaggregation/",
+   "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+   "source": "Cloudflare Blog",
+   "category": "Cloud & Infrastructure",
+   "published": "2026-12-23T20:11:04+00:00",
+   "id": "cc7e7e3933abac72a2bd96999e580b5053727b6adf5364a977dcdcf0dd3f23b8",
+   "tags": [
+    "ai",
+    "cloud",
+    "networking",
+    "security",
+    "web"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+   "link": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+   "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more diverse. The problem: one limit fits all Kubernetes nodes have a finite number of process IDs to ",
+   "source": "Kubernetes Blog",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-23T18:30:00+00:00",
+   "id": "2af648a9c09cc5d258fbfdb72f6537778c317c0306e4f023b63895ba7ced901c",
+   "tags": [
+    "cloud-native",
+    "kubernetes",
+    "open-source"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Best of 2026: OpenAI Expands Into Developer Hardware With Codex Micro Keyboard",
+   "link": "https://devops.com/best-of-2026-openai-expands-into-developer-hardware-with-codex-micro-keyboard",
+   "summary": "Editor’s note: Originally published June 30, 2026, this was one of DevOps.com’s most-read stories of the year. OpenAI is preparing to launch its first branded hardware product, but rather than entering the crowded consumer device market, the company is starting with a tool designed specifically for software developers. The company has scheduled a July 15 […]",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-23T18:00:00+00:00",
+   "id": "ee071d793a79918642d5a0f6e39fc5b2fbedc243de686f61b45d99346b0eb822",
+   "tags": [
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "The problem with crop-based jet fuel",
+   "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+   "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-23T17:00:00+00:00",
+   "id": "6398b3b0f81c6543ab82cdae207f5027d77e0b9e86147be0651b7b997e448da8",
+   "tags": [
+    "research"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "See the data behind our investigation of deaths at the border",
+   "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-23T17:00:00+00:00",
+   "id": "5a9800605d49b0f96b7de49b698617ca0e1a07c919e2fe1596776d2c021b9f82",
+   "tags": [
+    "privacy",
+    "research"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-23T17:00:00+00:00",
+   "id": "52d1500161dc006dc1b7dc774c3ed8b8a8254802c5bf43bc315764ba05ba4a17",
+   "tags": [
+    "privacy",
+    "research"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
+   "link": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
+   "summary": "AI made writing code cheap, and open source is feeling it: anyone can turn an issue into a pull request in minutes, and projects are seeing a flood of PRs, issues and security reports as a...",
+   "source": "CNCF",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-23T15:11:51+00:00",
+   "id": "4a71a2741aad9b166d8e628a1bf86eab11b929378988cc4035d3f1b12c624159",
+   "tags": [
+    "ai",
+    "cloud-native",
+    "open-source",
+    "security"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Guarding the Planet from Solar Storms",
+   "link": "https://spectrum.ieee.org/guarding-from-solar-storms",
+   "summary": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats. HENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination, ",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-23T14:00:01+00:00",
+   "id": "8b034b7acaf9d4e2e6bfce3e706ad808256d6daf45985aebcfa931b32bda6bcf",
+   "tags": [
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Best of 2026: When AI Goes Really, Really Wrong: How PocketOS Lost All Its Data",
+   "link": "https://devops.com/best-of-2026-when-ai-goes-really-really-wrong-how-pocketos-lost-all-its-data",
+   "summary": "Editor’s note: Originally published April 28, 2026, this was one of DevOps.com’s most-read stories of the year. You can’t make this crap up. You just wish you could. Jer Crane, founder of the small vertical software company, PocketOS, reported on X that the AI Cursor coding agent and a Railway backup misconfiguration combined to briefly […]",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-23T14:00:00+00:00",
+   "id": "577a9f499228d2887f6c1ddf004f9d1e3b788da05c13823bdc6cf25634bea3f9",
+   "tags": [
+    "ai",
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "The Download: Science’s existential AI crisis and the right to know",
+   "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-23T13:10:00+00:00",
+   "id": "b684d3979cb35ff698923da5bcfbf1ec0568c09f9985d8bcbcf2b8347f7cc5c3",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Everything Changed in 2026. The Mission of DevOps Didn’t",
+   "link": "https://devops.com/everything-changed-in-2026-the-mission-of-devops-didnt",
+   "summary": "When we launched DevOps.com back in 2014, I don’t think any of us envisioned a world in which we would be debating whether we needed human beings to write software anymore. Hell, we were still debating whether DevOps was a job title. For those of you who were around back then, you probably remember some […]",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-23T13:00:00+00:00",
+   "id": "efd3536f11812093e3cfd343fb14dcf857769f81a1b7635b7348ee9cf972d970",
+   "tags": [
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+   "link": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+   "summary": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When cooling can’t keep up with modern workloads, the consequ",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-23T12:17:45+00:00",
+   "id": "e1d252eadd3f2b29cd174fffbb49250bb4366bc2dce85c08be7000ec2cc1a591",
+   "tags": [
+    "ai",
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
+   "link": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the default and uses a classifier to block risky commands. It blocked 89 percent of planted dangerous commands in a study, but it is probabilistic. Deterministic deny rules, hooks, and CI checks are still advised. By Olimpiu Pop",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-23T12:12:00+00:00",
+   "id": "b92d835a7bce55168063c576329940b4fba4b23aad039e110c2f9dc82d7118ec",
+   "tags": [
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Remediating CVEs across the stack",
+   "link": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
+   "summary": "Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with...",
+   "source": "CNCF",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-23T12:00:00+00:00",
+   "id": "974099df6c5107d7a18e87c021ca58c374886ae7da6d2f27b97c4dfdaaee123a",
+   "tags": [
+    "cloud-native",
+    "kubernetes",
+    "open-source",
+    "security"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
+   "link": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Viktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines. He covers building high-quality SBOMs in CI pipelines through creation, augmentation, enrichment, and Cosign attestation, avoiding monolithic container pitfalls, managing multi-component lifecycles, and scaling distribution using the Transparency Exchange API. By ",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-23T11:00:00+00:00",
+   "id": "f66d44e153b1a52ce2e3d89bd6c1aabd16e15d34c1501ac03daf5c7d7c2340f3",
+   "tags": [
+    "architecture",
+    "cloud-native",
+    "programming"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "This astrophysicist’s techniques could reveal the very first stars",
+   "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+   "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-23T10:00:00+00:00",
+   "id": "505770846b081ca7e50bb46bef50d8152ddc6d1bd43333b922e50a1b79c24340",
+   "tags": [
+    "research"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
+   "link": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose them, and the application changes needed to turn those findings into reliable release checks. By Tejas ",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-23T09:00:00+00:00",
+   "id": "11b09475ac19536f82ddc2b5921bdf8574d5ccc0af0739d4f2dd9e7b964d0c9a",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+   "link": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases, rotated credentials and, following a separate security incident affecting HCP Terraform, suspended its hosted service for an extended period. By Ma",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-23T09:00:00+00:00",
+   "id": "184303364d20ae09091df37814ec90dc343a6aca77581e5d14b78acba4c85de9",
+   "tags": [
+    "architecture",
+    "programming",
+    "security"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
+   "link": "https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Node.js 27.0.0-alpha.0.0.0 is the first Alpha under a new annual release cadence. It updates V8 to 15.6, enables new ECMAScript iterator features, upgrades OpenSSL to 4.1.0, and changes serialization formats and memory defaults. Breaking changes may still occur. Alpha builds are not for production; Node.js recommends LTS releases, with Node.js 27 LTS planned for October 2027. By Daniel Curtis",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-23T07:21:00+00:00",
+   "id": "6227016a576e1207b0595f5f99e2676263f7af81aba2a66cacc9fbc0f0d730dd",
+   "tags": [
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "Animating worlds",
+   "link": "https://openai.com/index/animating-worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-23T00:00:00+00:00",
+   "id": "7c825765ca7384c2b9af201f68bd5efbdd9876541cc1cb4a1dab276e2f15b384",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
+  {
+   "title": "A Sonnet for Another Machine",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "source": "OpenAI News",
+   "category": "AI & ML",
+   "published": "2026-12-23T00:00:00+00:00",
+   "id": "4fab33da78714cc20d4d123fce384cd72a33a76d263d67cd14414a13e7cb4e74",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
+  },
   {
    "title": "Introducing Autonomous WAF: The attack is in the pattern",
    "link": "https://blog.cloudflare.com/autonomous-waf/",
@@ -109,6 +458,21 @@
     "programming"
    ],
    "first_seen": "2026-12-23T06:18:01.329310+00:00"
+  },
+  {
+   "title": "Bringing real-time security oversight to AI agents",
+   "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "source": "Google DeepMind",
+   "category": "AI & ML",
+   "published": "2026-12-22T14:02:46+00:00",
+   "id": "405742c61e44c0a92470f34c5a546b76f8721ac0a55914d2845d359b0e8a99e0",
+   "tags": [
+    "ai",
+    "research",
+    "security"
+   ],
+   "first_seen": "2026-12-24T06:17:54.770983+00:00"
   },
   {
    "title": "AI’s Next New Thing Could Be an Old Idea",
@@ -229,7 +593,7 @@
    "first_seen": "2026-12-23T06:18:01.329310+00:00"
   },
   {
-   "title": "Inside Honeycomb's Move From Lambda Functions to Managed Instances",
+   "title": "Inside Honeycomb's Move from Lambda Functions to Managed Instances",
    "link": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "summary": "Honeycomb, the observability vendor, has published an account of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which runs Lambda execution environments on EC2 capacity chosen by the customer. The post, Outgrowing Lambda Functions, Not Lambda, was written by Liz Fong-Jones, Technical Fellow at Honeycomb. This reduced costs by up to 56%. By Matt Saun",
    "source": "InfoQ",
@@ -245,7 +609,7 @@
    "first_seen": "2026-12-23T06:18:01.329310+00:00"
   },
   {
-   "title": "Chrome 157 Ships HTML-in-Canvas: Letting Live DOM Render Inside 2D, WebGL and WebGPU Scenes",
+   "title": "Chrome 157 Ships HTML-in-Canvas: Letting Live DOM Render inside 2D, WebGL and WebGPU Scenes",
    "link": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "summary": "Chrome 157 ships the HTML-in-Canvas API by default, letting developers draw live, interactive HTML inside canvas elements in 2D, WebGL and WebGPU. Drawn content stays accessible and supports text selection and Find in Page. Edge follows through Chromium. Firefox and Safari lack support, and Mozilla has raised fingerprinting concerns. By Daniel Curtis",
    "source": "InfoQ",
