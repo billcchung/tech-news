@@ -1,7 +1,197 @@
 {
  "month": "2026-12",
- "updated": "2026-12-30T06:18:03.443283+00:00",
+ "updated": "2026-12-31T06:18:26.740962+00:00",
  "items": [
+  {
+   "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
+   "link": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
+   "summary": "When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
+   "source": "CNCF",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-30T21:45:28+00:00",
+   "id": "839b0620ebb163236aed4e375fe71cae8cf4a5b918c238bdbf670c280bdff38c",
+   "tags": [
+    "ai",
+    "cloud-native",
+    "hardware",
+    "open-source"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
+  {
+   "title": "Best of 2026: HashiCorp Suspends HCP Terraform Cloud Service After Intrusion",
+   "link": "https://devops.com/best-of-2026-hashicorp-suspends-hcp-terraform-cloud-service-after-intrusion",
+   "summary": "HashiCorp has temporarily suspended its hosted HCP Terraform service following the discovery of unauthorized access. The incident, alongside a separate investigation into compromised CI systems, highlights the risks posed by trusted automation accounts, release credentials and software supply chain attacks.",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-30T18:00:00+00:00",
+   "id": "a5edab81f06eba0c6cd14cf95c1c065ceba94bad2c6342d9c0b99b911deb8386",
+   "tags": [
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
+  {
+   "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+   "link": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process. A key factor in its success was operating the data lake as a hybrid environment spanning on-premises and cloud infrastructure. By Sergio De Simone",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-30T17:00:00+00:00",
+   "id": "2f62d388bb100dce1e6239d0ffb153b4e597f8ee5e4504b232a008f896e85414",
+   "tags": [
+    "architecture",
+    "cloud",
+    "programming"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
+  {
+   "title": "11 Engineering Milestones to Expect in 2027",
+   "link": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+   "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Scienc",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-30T15:00:03+00:00",
+   "id": "d02c76042aeec2e7e6a90ae49f340de5ed5872feed3b86a62b25fa367cac5421",
+   "tags": [
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
+  {
+   "title": "Agoda Simplifies Complex Filter State Management with RSQL in URLs",
+   "link": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable. The approach uses a common filter expression that the frontend and backend independently parse, while application-controlled mappings and SQL parameter binding protect dynamic query execution. By Leela Kumili",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-30T14:49:00+00:00",
+   "id": "0976f4ea76e9e148253e849a95fe3a052f78a5cbe38a8ebb0ce65962cf7252b0",
+   "tags": [
+    "architecture",
+    "databases",
+    "programming"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
+  {
+   "title": "Best of 2026: GitHub Hit by Widespread Outage, Halting Work for Global Developers",
+   "link": "https://devops.com/best-of-2026-github-hit-by-widespread-outage-halting-work-for-global-developers",
+   "summary": "Editor’s note: Originally published August 17, 2026, this was one of DevOps.com’s most-read stories of the year. A major technical outage struck GitHub on Monday morning, disrupting workflows for millions of developers worldwide for several hours as critical services, automated testing pipelines, and artificial intelligence (AI) coding tools suffered high error rates. The hosting platform […]",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-30T14:00:00+00:00",
+   "id": "215901cb88394d9b0d1f21c5b0d3db5d4ff3f8fef34d196f275cc28c1656cf89",
+   "tags": [
+    "ai",
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
+  {
+   "title": "Top Tech 2027",
+   "link": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+   "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or countering flagrant AI abuse, such as California’s rules to thwart deepfakes. Expe",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-30T13:51:35+00:00",
+   "id": "2895f0abf92eff1745fc9bc443d3b3b713956a29cb622d4bcfeb75fe1a5f89d7",
+   "tags": [
+    "ai",
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
+  {
+   "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+   "link": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modeling streams as queryable tables backed by Apache Arrow, RocksDB, and zero-copy lakehouse tiering simplifies stateful Flink processing, cuts network costs via server-side pruning, and unifies real-time analytics and AI workloads. By Giannis",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-30T11:00:00+00:00",
+   "id": "35e291d5ffc895dc1c4ae79e473675aef3e82d7a7cd8de4d3afe9b1a5bf02c8b",
+   "tags": [
+    "ai",
+    "architecture",
+    "networking",
+    "open-source",
+    "programming"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
+  {
+   "title": "Job titles of the future: Neural implant trainer",
+   "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+   "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-30T10:00:00+00:00",
+   "id": "100bede812cd786e86bf9d39a8d42d76f8c4da739201a7af637764389076b7e9",
+   "tags": [
+    "research"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
+  {
+   "title": "Here are the climate highs and lows of 2026",
+   "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+   "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-30T10:00:00+00:00",
+   "id": "33d2912f81c07753724e5fb57f3527d9359725d80f6c4cf7f39fb31403bc7a77",
+   "tags": [
+    "research"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
+  {
+   "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+   "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+   "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-30T10:00:00+00:00",
+   "id": "d63ff02887b045ec8498d56dc77a13cdd7b52491f4900213f20eefd5d0d3743e",
+   "tags": [
+    "research"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
+  {
+   "title": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
+   "link": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "In this article, we will examine how to manage asynchronous state update involving shared network requests and late responses. We will explore why actor isolation and Sendable alone cannot guarantee correct UI state and how ownership and cancellation govern an operation’s lifetime, while commit authority determines whether its result is still valid for the current request and session. By Abhishek ",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-30T09:00:00+00:00",
+   "id": "15bffd07f29a6540fa7aa665df9db213a9e784f0df6a5bad3921c75de175213a",
+   "tags": [
+    "architecture",
+    "networking",
+    "programming"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
+  {
+   "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+   "link": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2. It supports native plugins and a QuickJS runtime for JavaScript plugins. Scope hoisting and some features are removed or missing. A December benchmark showed mixed results. By Daniel Curtis",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-30T07:52:00+00:00",
+   "id": "af959a2bd463da8e5342559a9c29521e77908896231d0ce7160b19a837584c15",
+   "tags": [
+    "architecture",
+    "programming",
+    "research"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
   {
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
    "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
@@ -15,6 +205,21 @@
     "security"
    ],
    "first_seen": "2026-12-30T06:18:03.443283+00:00"
+  },
+  {
+   "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+   "link": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+   "summary": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment stays broad, more wafers are at risk, suspect equipment stays idle, and recovery is delayed. A typi",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-29T23:09:36+00:00",
+   "id": "640ce6d647bc0db82fc6378bd01234014efb5ef97d8d53500231df4318bf3a48",
+   "tags": [
+    "ai",
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2026-12-31T06:18:26.740962+00:00"
   },
   {
    "title": "Teen Mentors Open the Door to STEM Research",
