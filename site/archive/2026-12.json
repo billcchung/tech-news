@@ -1,7 +1,217 @@
 {
  "month": "2026-12",
- "updated": "2026-12-31T06:18:26.740962+00:00",
+ "updated": "2027-01-01T06:19:17.173066+00:00",
  "items": [
+  {
+   "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+   "link": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for reporting tools. By Renato Losio",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-31T19:52:00+00:00",
+   "id": "13a2e0c45bf12479cf47269aea05b8e825a4ef439b8abfbe9376d9ad9aa26c41",
+   "tags": [
+    "architecture",
+    "databases",
+    "open-source",
+    "programming"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
+  {
+   "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+   "link": "https://spectrum.ieee.org/computer-science-board-game",
+   "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J. JOB TITLE: Vice president of global technology MEMBER GRADE: Member ALMA MATERS: Drexel University, Philadelphia National Technological University, Fort Coll",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-31T19:00:02+00:00",
+   "id": "b2042c14f6b7edc02b7ded6f6f1824f1df6802ddaec3bac78f25354be2309c62",
+   "tags": [
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
+  {
+   "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+   "link": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+   "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing. Other components would benefit from knowing whether a Node is currently being drained and whether it",
+   "source": "Kubernetes Blog",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-31T18:30:00+00:00",
+   "id": "96d2bf0f8692ad9a6678443f85210bfe5f85f06db2119b04d622f086b9ed72fe",
+   "tags": [
+    "cloud-native",
+    "kubernetes",
+    "open-source"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
+  {
+   "title": "Best of 2026: Security Flaws in Anthropic’s Claude Code Risk Stolen Data, System Takeover",
+   "link": "https://devops.com/best-of-2026-security-flaws-in-anthropics-claude-code-risk-stolen-data-system-takeover",
+   "summary": "Editor’s note: Originally published February 26, 2026, this was one of DevOps.com’s most-read stories of the year. Three critical vulnerabilities found in Anthropic’s Claude Code agentic AI developer tool could be exploited simply by cloning and opening an untrusted project and lead to system takeover, stolen API keys, and credential theft, according to security researchers […]",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-31T18:00:00+00:00",
+   "id": "1d0ea5aad88106c0968fc37b824afa79bcafc43782ddadf3bcd4add21a0f3696",
+   "tags": [
+    "ai",
+    "dev-tools",
+    "observability",
+    "security"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
+  {
+   "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+   "link": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a working staging version in just one week and shipping to production in three months. By Sergio De Simone",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-31T17:00:00+00:00",
+   "id": "cde3ee2982d9a333118e2d52abddeb7238e1b79eb66eea5dd061011cbb874774",
+   "tags": [
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
+  {
+   "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+   "link": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents convert natively. Harbor plans to default to v2.0 from April 1, 2027. By Hien Luu",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-31T15:00:00+00:00",
+   "id": "f545e3b7919fcee7a42efc7db07764753f486e6a2607d18aa449f03c9a41e3d0",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
+  {
+   "title": "Here’s to a Year of Innovating Interestingly",
+   "link": "https://spectrum.ieee.org/weird-times-in-tech",
+   "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or collapse, or binge-watch whatever. At last night’s show, generational rifts were a rich source of humor. Alpha, Z, millennials, X. As a lat",
+   "source": "IEEE Spectrum",
+   "category": "Hardware & Emerging Tech",
+   "published": "2026-12-31T14:00:03+00:00",
+   "id": "162227bf2553824af159c60747a9182b268d44bbac10785b7953fc05478d21d7",
+   "tags": [
+    "hardware",
+    "research"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
+  {
+   "title": "Best of 2026: GitHub Faces Scaling Issues as AI Development Surges",
+   "link": "https://devops.com/best-of-2026-github-faces-scaling-issues-as-ai-development-surges",
+   "summary": "Editor’s note: Originally published April 28, 2026, this was one of DevOps.com’s most-read stories of the year. It appears that GitHub has its hands full adjusting to the demands of scaling AI workloads. First, the company paused sign-ups for its Copilot subscription tiers in response to a wave of demand from agentic AI projects. Then […]",
+   "source": "DevOps.com",
+   "category": "DevOps & Reliability",
+   "published": "2026-12-31T14:00:00+00:00",
+   "id": "9a0d311846586e78a80a4a83602773d4f7fd1b3e7a1c412d59ef12a8f7e98ff1",
+   "tags": [
+    "ai",
+    "dev-tools",
+    "observability"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
+  {
+   "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+   "link": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-31T12:00:00+00:00",
+   "id": "d0b9f2a483c74a8fee3c1774d6574d3b34ce0562eb37a14f4662405a79ccf3fc",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
+  {
+   "title": "How Artificial Intelligence Changes the Work of Software Engineers",
+   "link": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Software engineers remain owners of the software that they produce and ship using artificial intelligence. Their focus shifts to building a software engineering system that reliably turns intents into outcomes. The best engineer in the room is a force multiplier. They change, and they make it easier not just for everyone else to do their work, but for everyone to create more together. By Ben Linde",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-31T11:53:00+00:00",
+   "id": "f0939ed42a2620a927289cbbaee4451f9f0802ea5284b2dd5a20640c3cddff42",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
+  {
+   "title": "How Copenhagen charts a path forward for clean shipping",
+   "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+   "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of the banana-yellow electric ferry as…",
+   "source": "MIT Technology Review",
+   "category": "General Tech",
+   "published": "2026-12-31T10:00:00+00:00",
+   "id": "9ca7a9bbf7a624b1ff33f81ac2a53fa19809c319265852b1028720d8c70c3438",
+   "tags": [
+    "research"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
+  {
+   "title": "Article: Building a Self-Service Performance Testing Platform",
+   "link": "https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs. The team stabilized environments, automated reporting and deployment, stored baselines, and added AI-assisted analysis that matched manual review in over eighty percent of runs. They recommend prioritizing stability and reproducibility. By Raisa Lipatova",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-31T09:00:00+00:00",
+   "id": "ebf94a3779361a0886c26fc231359116aab0864fab6cee432210b894595cc668",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
+  {
+   "title": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
+   "link": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Symantec reported \"Mooncrack,\" a campaign against LiteLLM proxies and MCP tool interfaces, observed on one honeypot from a single IP. The actor attempted credential spraying, SSRF to AWS metadata, and SQL injection. No payloads executed or credentials left. Recommended controls include removing admin endpoints from public access, enforcing IMDSv2, and restricting egress. By Olimpiu Pop",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-31T07:07:00+00:00",
+   "id": "217d56085cd4f49d942d841ba47d9b08f3d8a9afdac538726c04385208a578fc",
+   "tags": [
+    "architecture",
+    "cloud",
+    "databases",
+    "programming"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
+  {
+   "title": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
+   "link": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "summary": "Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for runtime config. It changes route rule matching, improves SSR speed and reduces server output size, and patches three security issues, including a _payload.json leak. Vue ^3.5.46 is now required. By Daniel Curtis",
+   "source": "InfoQ",
+   "category": "Software Engineering",
+   "published": "2026-12-31T07:06:00+00:00",
+   "id": "e8922a7a8bc8f9b1f7614fda02528ec815387608f946addd5c8522c9065dfd98",
+   "tags": [
+    "ai",
+    "architecture",
+    "programming",
+    "security",
+    "web"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
+  },
   {
    "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
    "link": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
@@ -33,7 +243,7 @@
    "first_seen": "2026-12-31T06:18:26.740962+00:00"
   },
   {
-   "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+   "title": "Uber Migrates its Huge Data Lake to the Cloud without Halting Production",
    "link": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "summary": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process. A key factor in its success was operating the data lake as a hybrid environment spanning on-premises and cloud infrastructure. By Sergio De Simone",
    "source": "InfoQ",
@@ -191,6 +401,20 @@
     "research"
    ],
    "first_seen": "2026-12-31T06:18:26.740962+00:00"
+  },
+  {
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "link": "https://huggingface.co/blog/agentic-resource-discovery",
+   "summary": "",
+   "source": "Hugging Face Blog",
+   "category": "AI & ML",
+   "published": "2026-12-30T00:00:00+00:00",
+   "id": "bd9980bea6647d2dc4f8e89d2c244bc84f14c5ba1382e4b41b59e29afd65ebc0",
+   "tags": [
+    "ai",
+    "open-source"
+   ],
+   "first_seen": "2027-01-01T06:19:17.173066+00:00"
   },
   {
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
